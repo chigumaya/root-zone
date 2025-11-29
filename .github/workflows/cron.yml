@@ -1,0 +1,28 @@
+name: daily update
+on:
+  workflow_dispatch:
+  schedule:
+    #         M H d m w (UTC)
+    - cron: '11 3 * * *'
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@master
+      - name: update
+        run: |
+          apt update
+          apt install -y bind9-dnsutils
+          sh axfr.sh
+          d=$(cat serial.txt)
+          git config --global user.email bot@internal
+          git config --global user.name bot
+          if git commit -a -m $d; then
+            git push origin master
+            case "$d" in
+            *01??)
+              git tag -a $d -m $d
+              git push origin $d
+              ;;
+            esac
+          fi
