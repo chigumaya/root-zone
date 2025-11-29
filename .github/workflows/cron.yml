@@ -15,8 +15,6 @@ jobs:
       - uses: actions/checkout@v3
       - name: update
         run: |
-          sudo apt-get update
-          sudo apt-get install -y bind9-dnsutils
           sh axfr.sh
           d=$(cat serial.txt)
           git config --global user.email "bot@internal"
