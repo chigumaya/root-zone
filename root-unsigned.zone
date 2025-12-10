@@ -1,4 +1,4 @@
-.			86400	IN	SOA	a.root-servers.net. nstld.verisign-grs.com. 2025120802 1800 900 604800 86400
+.			86400	IN	SOA	a.root-servers.net. nstld.verisign-grs.com. 2025120903 1800 900 604800 86400
 .			518400	IN	NS	a.root-servers.net.
 .			518400	IN	NS	b.root-servers.net.
 .			518400	IN	NS	c.root-servers.net.
@@ -15,7 +15,7 @@
 .			172800	IN	DNSKEY	256 3 8 AwEAAeuS7hMRZ7muj1c/ew2DoavxkBw3jUG5R79pKVDI39fxvlD1HfJY GJERnXuV4SrQfUPzWw/lt5Axb0EqXL/sQ2ZyntVmwQwoSXi2l9smlIKh 2UrkTmmozRCPe7GS4fZTE4Ew7AV4YprTLgVmxiGP4unRuXkYOgQJXCIB pVCmEdUli6X2sm0i5ZilU/Q+rX3RDw+eYPP7K0cJnJ+ZnvQDy14+BFtr eWl9enNQljgGpBp26lEp1z7AbvUfzkQNVCVGaM8jEaCSALXiROlwCQMO dj+tpLXFf99kdJnTQw2cpEr1uGs/yENAJpoGhbjZAoIkXzDUBSlfFeYz 7FWzH6gIe7M=
 .			172800	IN	DNSKEY	257 3 8 AwEAAaz/tAm8yTn4Mfeh5eyI96WSVexTBAvkMgJzkKTOiW1vkIbzxeF3 +/4RgWOq7HrxRixHlFlExOLAJr5emLvN7SWXgnLh4+B5xQlNVz8Og8kv ArMtNROxVQuCaSnIDdD5LKyWbRd2n9WGe2R8PzgCmr3EgVLrjyBxWezF 0jLHwVN8efS3rCj/EWgvIWgb9tarpVUDK/b58Da+sqqls3eNbuv7pr+e oZG+SrDK6nWeL3c6H5Apxz7LjVc1uTIdsIXxuOLYA4/ilBmSVIzuDWfd RUfhHdY6+cn8HFRm+2hM8AnXGXws9555KrUB5qihylGa8subX2Nn6UwN R1AkUTV74bU=
 .			172800	IN	DNSKEY	257 3 8 AwEAAa96jeuknZlaeSrvyAJj6ZHv28hhOKkx3rLGXVaC6rXTsDc449/c idltpkyGwCJNnOAlFNKF2jBosZBU5eeHspaQWOmOElZsjICMQMC3aeHb GiShvZsx4wMYSjH8e7Vrhbu6irwCzVBApESjbUdpWWmEnhathWu1jo+s iFUiRAAxm9qyJNg/wOZqqzL/dL/q8PkcRU5oUKEpUge71M3ej2/7CPqp dVwuMoTvoB+ZOT4YeGyxMvHmbrxlFzGOHOijtzN+u1TQNatX2XBuzZNQ 1K+s2CXkPIZo7s6JgZyvaBevYtxPvYLw4z9mR7K2vaF18UYH9Z9GNUUe ayffKC73PYc=
-.			86400	IN	ZONEMD	2025120802 1 1 189353F14B0F65CBC428EC364C874E9C82CDFA05CB42160E1A1794D2 D49BC2EF96F26199CA7CBB56CF79AB838988D8E8
+.			86400	IN	ZONEMD	2025120903 1 1 61A30F74EF81A168CE6EF01B5CBEF703AF57A062B0D04E183B6E9A03 7D14220D37D6760DD8808150F49CC6EA605D724D
 aaa.			172800	IN	NS	a.nic.aaa.
 aaa.			172800	IN	NS	b.nic.aaa.
 aaa.			172800	IN	NS	c.nic.aaa.
@@ -3729,6 +3729,8 @@ cloud.			172800	IN	NS	ns01.trs-dns.com.
 cloud.			172800	IN	NS	ns01.trs-dns.net.
 cloud.			172800	IN	NS	ns01.trs-dns.org.
 cloud.			172800	IN	NS	ns01.trs-dns.info.
+cloud.			172800	IN	NS	ns10.trs-dns.org.
+cloud.			172800	IN	NS	ns10.trs-dns.info.
 cloud.			86400	IN	DS	7041 13 2 03E1B41319FDD3A14E27CE35FFBA8036DA51E328165CE102AE69A6C1 203F64E4
 club.			172800	IN	NS	a.nic.club.
 club.			172800	IN	NS	b.nic.club.
@@ -4245,6 +4247,8 @@ coop.			172800	IN	NS	ns01.trs-dns.com.
 coop.			172800	IN	NS	ns01.trs-dns.net.
 coop.			172800	IN	NS	ns01.trs-dns.org.
 coop.			172800	IN	NS	ns01.trs-dns.info.
+coop.			172800	IN	NS	ns10.trs-dns.org.
+coop.			172800	IN	NS	ns10.trs-dns.info.
 coop.			86400	IN	DS	39183 13 2 FD71E26868BF7F277DFA0800AA6F51E12E00C8B61841B35DAAE12CD8 6A34606F
 corsica.		172800	IN	NS	d.nic.fr.
 corsica.		172800	IN	NS	f.ext.nic.fr.
@@ -6037,6 +6041,8 @@ feedback.		172800	IN	NS	ns01.trs-dns.com.
 feedback.		172800	IN	NS	ns01.trs-dns.net.
 feedback.		172800	IN	NS	ns01.trs-dns.org.
 feedback.		172800	IN	NS	ns01.trs-dns.info.
+feedback.		172800	IN	NS	ns10.trs-dns.org.
+feedback.		172800	IN	NS	ns10.trs-dns.info.
 feedback.		86400	IN	DS	8710 13 2 D28054E80046B19C06009C25B451836BEBE30A7516ED8C8E51B044E0 D2144B64
 ferrari.		172800	IN	NS	a0.nic.ferrari.
 ferrari.		172800	IN	NS	a2.nic.ferrari.
@@ -6550,6 +6556,8 @@ forum.			172800	IN	NS	ns01.trs-dns.com.
 forum.			172800	IN	NS	ns01.trs-dns.net.
 forum.			172800	IN	NS	ns01.trs-dns.org.
 forum.			172800	IN	NS	ns01.trs-dns.info.
+forum.			172800	IN	NS	ns10.trs-dns.org.
+forum.			172800	IN	NS	ns10.trs-dns.info.
 forum.			86400	IN	DS	48583 13 2 DE6529EC2AC6952FE38E419097C4AED7DE20B78B91C88753F70B254C CDFCD543
 foundation.		172800	IN	NS	v0n0.nic.foundation.
 foundation.		172800	IN	NS	v0n1.nic.foundation.
@@ -7105,6 +7113,8 @@ gift.			172800	IN	NS	ns01.trs-dns.com.
 gift.			172800	IN	NS	ns01.trs-dns.net.
 gift.			172800	IN	NS	ns01.trs-dns.org.
 gift.			172800	IN	NS	ns01.trs-dns.info.
+gift.			172800	IN	NS	ns10.trs-dns.org.
+gift.			172800	IN	NS	ns10.trs-dns.info.
 gift.			86400	IN	DS	45508 13 2 EEA1DC9AE9E1BD91256962BFB0D639C8DF881E8C56981B667FFFC27D AF293A6B
 gifts.			172800	IN	NS	v0n0.nic.gifts.
 gifts.			172800	IN	NS	v0n1.nic.gifts.
@@ -12678,6 +12688,8 @@ observer.		172800	IN	NS	ns01.trs-dns.com.
 observer.		172800	IN	NS	ns01.trs-dns.net.
 observer.		172800	IN	NS	ns01.trs-dns.org.
 observer.		172800	IN	NS	ns01.trs-dns.info.
+observer.		172800	IN	NS	ns10.trs-dns.org.
+observer.		172800	IN	NS	ns10.trs-dns.info.
 observer.		86400	IN	DS	15964 13 2 406B287804778738DCF0B6D94BF410455D500E7A3DCEAF8D34C5AFA8 6C91A6E1
 office.			172800	IN	NS	dns1.nic.microsoft.
 office.			172800	IN	NS	dns2.nic.microsoft.
@@ -13416,6 +13428,8 @@ pid.			172800	IN	NS	ns01.trs-dns.com.
 pid.			172800	IN	NS	ns01.trs-dns.net.
 pid.			172800	IN	NS	ns01.trs-dns.org.
 pid.			172800	IN	NS	ns01.trs-dns.info.
+pid.			172800	IN	NS	ns10.trs-dns.org.
+pid.			172800	IN	NS	ns10.trs-dns.info.
 pid.			86400	IN	DS	43839 13 2 A8997EC116A3E8E9BEFF3C5170352C427956DDD9E3FBAA5166108D1A 61574246
 pin.			172800	IN	NS	dns1.nic.pin.
 pin.			172800	IN	NS	dns2.nic.pin.
