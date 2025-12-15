@@ -11,4 +11,4 @@ if cmp serial.new serial.txt >/dev/null; then
 fi
 mv root.zone.new root.zone
 mv serial.new serial.txt
-awk '$4=="RRSIG"||$4=="NSEC" {next} {print}' root.zone > root-unsigned.zone
+awk 'NR==1 {$7=0} $4=="RRSIG"||$4=="NSEC" {next} {print}' root.zone > root-unsigned.zone
