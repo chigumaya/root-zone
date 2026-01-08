@@ -16,7 +16,7 @@
 .			172800	IN	DNSKEY	256 3 8 AwEAAeuS7hMRZ7muj1c/ew2DoavxkBw3jUG5R79pKVDI39fxvlD1HfJY GJERnXuV4SrQfUPzWw/lt5Axb0EqXL/sQ2ZyntVmwQwoSXi2l9smlIKh 2UrkTmmozRCPe7GS4fZTE4Ew7AV4YprTLgVmxiGP4unRuXkYOgQJXCIB pVCmEdUli6X2sm0i5ZilU/Q+rX3RDw+eYPP7K0cJnJ+ZnvQDy14+BFtr eWl9enNQljgGpBp26lEp1z7AbvUfzkQNVCVGaM8jEaCSALXiROlwCQMO dj+tpLXFf99kdJnTQw2cpEr1uGs/yENAJpoGhbjZAoIkXzDUBSlfFeYz 7FWzH6gIe7M=
 .			172800	IN	DNSKEY	257 3 8 AwEAAaz/tAm8yTn4Mfeh5eyI96WSVexTBAvkMgJzkKTOiW1vkIbzxeF3 +/4RgWOq7HrxRixHlFlExOLAJr5emLvN7SWXgnLh4+B5xQlNVz8Og8kv ArMtNROxVQuCaSnIDdD5LKyWbRd2n9WGe2R8PzgCmr3EgVLrjyBxWezF 0jLHwVN8efS3rCj/EWgvIWgb9tarpVUDK/b58Da+sqqls3eNbuv7pr+e oZG+SrDK6nWeL3c6H5Apxz7LjVc1uTIdsIXxuOLYA4/ilBmSVIzuDWfd RUfhHdY6+cn8HFRm+2hM8AnXGXws9555KrUB5qihylGa8subX2Nn6UwN R1AkUTV74bU=
 .			172800	IN	DNSKEY	257 3 8 AwEAAa96jeuknZlaeSrvyAJj6ZHv28hhOKkx3rLGXVaC6rXTsDc449/c idltpkyGwCJNnOAlFNKF2jBosZBU5eeHspaQWOmOElZsjICMQMC3aeHb GiShvZsx4wMYSjH8e7Vrhbu6irwCzVBApESjbUdpWWmEnhathWu1jo+s iFUiRAAxm9qyJNg/wOZqqzL/dL/q8PkcRU5oUKEpUge71M3ej2/7CPqp dVwuMoTvoB+ZOT4YeGyxMvHmbrxlFzGOHOijtzN+u1TQNatX2XBuzZNQ 1K+s2CXkPIZo7s6JgZyvaBevYtxPvYLw4z9mR7K2vaF18UYH9Z9GNUUe ayffKC73PYc=
-.			86400	IN	ZONEMD	2026010601 1 1 9CB07DB34D62E2F89140D3E9DFF90C8E2F0132FC796E8484562363AD 5463B539E4A51F9FBDA8D76EA34977955E3647D6
+.			86400	IN	ZONEMD	2026010702 1 1 535D883498037FD6E9AB1AD391235A2747E113C90965A54A5D056A1C 3BF3D21393F2739F2E6FBD44112A4BC4F9CB82D6
 aaa.			172800	IN	NS	a.nic.aaa.
 aaa.			172800	IN	NS	b.nic.aaa.
 aaa.			172800	IN	NS	c.nic.aaa.
@@ -252,8 +252,8 @@ v0n1.nic.accountants.	172800	IN	A	65.22.33.31
 v0n1.nic.accountants.	172800	IN	AAAA	2a01:8840:23::31
 v0n2.nic.accountants.	172800	IN	A	65.22.34.31
 v0n2.nic.accountants.	172800	IN	AAAA	2a01:8840:24::31
-v0n3.nic.accountants.	172800	IN	A	161.232.16.31
 v0n3.nic.accountants.	172800	IN	AAAA	2a01:8840:fa::31
+v0n3.nic.accountants.	172800	IN	A	161.232.16.31
 v2n0.nic.accountants.	172800	IN	A	65.22.35.31
 v2n0.nic.accountants.	172800	IN	AAAA	2a01:8840:25::31
 v2n1.nic.accountants.	172800	IN	A	161.232.17.31
@@ -502,8 +502,8 @@ v0n2.nic.airbus.	172800	IN	A	65.22.110.10
 v0n2.nic.airbus.	172800	IN	AAAA	2a01:8840:6c::10
 v0n3.nic.airbus.	172800	IN	A	161.232.32.10
 v0n3.nic.airbus.	172800	IN	AAAA	2a01:8840:108::10
-v2n0.nic.airbus.	172800	IN	A	65.22.111.10
 v2n0.nic.airbus.	172800	IN	AAAA	2a01:8840:6d::10
+v2n0.nic.airbus.	172800	IN	A	65.22.111.10
 v2n1.nic.airbus.	172800	IN	A	161.232.33.10
 v2n1.nic.airbus.	172800	IN	AAAA	2a01:8840:109::10
 airforce.		172800	IN	NS	v0n0.nic.airforce.
@@ -586,8 +586,8 @@ a0.nic.alipay.		172800	IN	A	65.22.128.25
 a0.nic.alipay.		172800	IN	AAAA	2a01:8840:7e::25
 a2.nic.alipay.		172800	IN	A	65.22.131.25
 a2.nic.alipay.		172800	IN	AAAA	2a01:8840:81::25
-b0.nic.alipay.		172800	IN	A	65.22.129.25
 b0.nic.alipay.		172800	IN	AAAA	2a01:8840:7f::25
+b0.nic.alipay.		172800	IN	A	65.22.129.25
 c0.nic.alipay.		172800	IN	A	65.22.130.25
 c0.nic.alipay.		172800	IN	AAAA	2a01:8840:80::25
 allfinanz.		172800	IN	NS	a.nic.allfinanz.
@@ -753,13 +753,13 @@ y.nic.amfam.		172800	IN	A	156.154.173.82
 y.nic.amfam.		172800	IN	AAAA	2610:a1:1075::1:82
 z.nic.amfam.		172800	IN	A	156.154.174.82
 z.nic.amfam.		172800	IN	AAAA	2610:a1:1076::1:82
+amica.			86400	IN	DS	37714 8 2 D2D98DD38D76B5819CD3079B1772EA5370F5CD0843CD53AF0569985C 6D92599F
 amica.			172800	IN	NS	a.nic.amica.
 amica.			172800	IN	NS	b.nic.amica.
 amica.			172800	IN	NS	c.nic.amica.
 amica.			172800	IN	NS	ns1.dns.nic.amica.
 amica.			172800	IN	NS	ns2.dns.nic.amica.
 amica.			172800	IN	NS	ns3.dns.nic.amica.
-amica.			86400	IN	DS	37714 8 2 D2D98DD38D76B5819CD3079B1772EA5370F5CD0843CD53AF0569985C 6D92599F
 a.nic.amica.		172800	IN	A	37.209.192.9
 a.nic.amica.		172800	IN	AAAA	2001:dcd:1::9
 b.nic.amica.		172800	IN	A	37.209.194.9
@@ -836,8 +836,8 @@ ao.			172800	IN	NS	a.ns.ao.
 ao.			172800	IN	NS	ao-e.ns.nic.cz.
 ao.			172800	IN	NS	ao02.dns.pt.
 ao.			172800	IN	NS	etld-1.anycast.net.
-a.ns.ao.		172800	IN	A	206.51.254.4
 a.ns.ao.		172800	IN	AAAA	2620:171:804:ad2::4
+a.ns.ao.		172800	IN	A	206.51.254.4
 aol.			172800	IN	NS	a0.nic.aol.
 aol.			172800	IN	NS	a2.nic.aol.
 aol.			172800	IN	NS	b0.nic.aol.
@@ -1003,8 +1003,8 @@ i.ns.arpa.		172800	IN	A	192.36.148.17
 i.ns.arpa.		172800	IN	AAAA	2001:7fe::53
 k.ns.arpa.		172800	IN	A	193.0.14.129
 k.ns.arpa.		172800	IN	AAAA	2001:7fd::1
-l.ns.arpa.		172800	IN	A	199.7.83.42
 l.ns.arpa.		172800	IN	AAAA	2001:500:9f::42
+l.ns.arpa.		172800	IN	A	199.7.83.42
 m.ns.arpa.		172800	IN	A	202.12.27.33
 m.ns.arpa.		172800	IN	AAAA	2001:dc3::35
 art.			172800	IN	NS	a.nic.art.
@@ -1435,12 +1435,12 @@ lim.utic.net.ba.	172800	IN	AAAA	2001:678:20::38
 sava.utic.net.ba.	172800	IN	A	195.130.35.3
 una.utic.net.ba.	172800	IN	A	204.61.216.117
 una.utic.net.ba.	172800	IN	AAAA	2001:500:14:6117:ad::1
+baby.			86400	IN	DS	11182 8 2 6B39CCC9BA6C73C818D68522547E5D56DB46E13607DC0E83047D6E11 1067DCB2
+baby.			86400	IN	DS	14956 8 2 523EC19F90BA1E0CD7292414999AAB7A1FE67F878097FAC9F18905FC 4D68AE08
 baby.			172800	IN	NS	a.nic.baby.
 baby.			172800	IN	NS	b.nic.baby.
 baby.			172800	IN	NS	c.nic.baby.
 baby.			172800	IN	NS	d.nic.baby.
-baby.			86400	IN	DS	11182 8 2 6B39CCC9BA6C73C818D68522547E5D56DB46E13607DC0E83047D6E11 1067DCB2
-baby.			86400	IN	DS	14956 8 2 523EC19F90BA1E0CD7292414999AAB7A1FE67F878097FAC9F18905FC 4D68AE08
 a.nic.baby.		172800	IN	A	194.169.218.101
 a.nic.baby.		172800	IN	AAAA	2001:67c:13cc::1:101
 b.nic.baby.		172800	IN	A	185.24.64.101
@@ -1601,8 +1601,8 @@ ns1.dns.nic.baseball.	172800	IN	A	156.154.144.200
 ns1.dns.nic.baseball.	172800	IN	AAAA	2610:a1:1071::c8
 ns2.dns.nic.baseball.	172800	IN	A	156.154.145.200
 ns2.dns.nic.baseball.	172800	IN	AAAA	2610:a1:1072::c8
-ns3.dns.nic.baseball.	172800	IN	A	156.154.159.200
 ns3.dns.nic.baseball.	172800	IN	AAAA	2610:a1:1073::c8
+ns3.dns.nic.baseball.	172800	IN	A	156.154.159.200
 basketball.		172800	IN	NS	a.nic.basketball.
 basketball.		172800	IN	NS	b.nic.basketball.
 basketball.		172800	IN	NS	c.nic.basketball.
@@ -1932,13 +1932,13 @@ anyns.nic.bi.		172800	IN	A	204.61.216.61
 anyns.nic.bi.		172800	IN	AAAA	2001:500:14:6061:ad::1
 ns.nic.bi.		172800	IN	A	196.2.8.205
 ns1.nic.bi.		172800	IN	A	196.2.12.205
+bible.			86400	IN	DS	8386 8 2 0E7835E59CA10B1E14B9F6AB4EED2B9F27B5BA318C66B4DE22166C4A 6686B9C3
 bible.			172800	IN	NS	a.nic.bible.
 bible.			172800	IN	NS	b.nic.bible.
 bible.			172800	IN	NS	c.nic.bible.
 bible.			172800	IN	NS	ns1.dns.nic.bible.
 bible.			172800	IN	NS	ns2.dns.nic.bible.
 bible.			172800	IN	NS	ns3.dns.nic.bible.
-bible.			86400	IN	DS	8386 8 2 0E7835E59CA10B1E14B9F6AB4EED2B9F27B5BA318C66B4DE22166C4A 6686B9C3
 a.nic.bible.		172800	IN	A	37.209.192.10
 a.nic.bible.		172800	IN	AAAA	2001:dcd:1::10
 b.nic.bible.		172800	IN	A	37.209.194.10
@@ -2273,8 +2273,8 @@ v0n3.nic.bofa.		172800	IN	A	161.232.32.4
 v0n3.nic.bofa.		172800	IN	AAAA	2a01:8840:108::4
 v2n0.nic.bofa.		172800	IN	A	65.22.111.4
 v2n0.nic.bofa.		172800	IN	AAAA	2a01:8840:6d::4
-v2n1.nic.bofa.		172800	IN	A	161.232.33.4
 v2n1.nic.bofa.		172800	IN	AAAA	2a01:8840:109::4
+v2n1.nic.bofa.		172800	IN	A	161.232.33.4
 bom.			172800	IN	NS	a.dns.br.
 bom.			172800	IN	NS	b.dns.br.
 bom.			172800	IN	NS	c.dns.br.
@@ -2440,13 +2440,13 @@ c.nic.box.		172800	IN	A	212.18.248.139
 c.nic.box.		172800	IN	AAAA	2a04:2b00:13ee::139
 d.nic.box.		172800	IN	A	212.18.249.139
 d.nic.box.		172800	IN	AAAA	2a04:2b00:13ff::139
+br.			86400	IN	DS	38298 13 2 9F2D4993F47B0F2751DE0007D70A2754EE532FE373761154D9EA7A8C B9D8EA18
 br.			172800	IN	NS	a.dns.br.
 br.			172800	IN	NS	b.dns.br.
 br.			172800	IN	NS	c.dns.br.
 br.			172800	IN	NS	d.dns.br.
 br.			172800	IN	NS	e.dns.br.
 br.			172800	IN	NS	f.dns.br.
-br.			86400	IN	DS	38298 13 2 9F2D4993F47B0F2751DE0007D70A2754EE532FE373761154D9EA7A8C B9D8EA18
 a.dns.br.		172800	IN	A	200.219.148.10
 a.dns.br.		172800	IN	AAAA	2001:12f8:6::10
 b.dns.br.		172800	IN	A	200.189.41.10
@@ -2775,8 +2775,8 @@ dns3.nic.call.		172800	IN	A	213.248.222.63
 dns3.nic.call.		172800	IN	AAAA	2a01:618:406::63
 dns4.nic.call.		172800	IN	A	43.230.50.63
 dns4.nic.call.		172800	IN	AAAA	2401:fd80:406::63
-dnsa.nic.call.		172800	IN	A	156.154.100.3
 dnsa.nic.call.		172800	IN	AAAA	2001:502:ad09::3
+dnsa.nic.call.		172800	IN	A	156.154.100.3
 dnsb.nic.call.		172800	IN	A	156.154.101.3
 dnsb.nic.call.		172800	IN	AAAA	2001:502:2eda::3
 dnsc.nic.call.		172800	IN	A	156.154.102.3
@@ -2859,10 +2859,10 @@ canon.			172800	IN	NS	b.gmoregistry.net.
 canon.			172800	IN	NS	k.gmoregistry.net.
 canon.			172800	IN	NS	l.gmoregistry.net.
 canon.			86400	IN	DS	5225 8 2 9A1FC16A90ACF3C7D3233480F45F595DEBDEF3F71AE637BF3F809367 0DDA7D8A
+capetown.		86400	IN	DS	6749 8 2 3B828190E412D1780FD97C538547F6698F1DB01570FFAE56EFB91F4E 4735E6A6
 capetown.		172800	IN	NS	ns2.dns.net.za.
 capetown.		172800	IN	NS	ns4.dns.net.za.
 capetown.		172800	IN	NS	coza1.dnsnode.net.
-capetown.		86400	IN	DS	6749 8 2 3B828190E412D1780FD97C538547F6698F1DB01570FFAE56EFB91F4E 4735E6A6
 capital.		172800	IN	NS	v0n0.nic.capital.
 capital.		172800	IN	NS	v0n1.nic.capital.
 capital.		172800	IN	NS	v0n2.nic.capital.
@@ -3029,13 +3029,13 @@ c.nic.cars.		172800	IN	A	212.18.248.129
 c.nic.cars.		172800	IN	AAAA	2a04:2b00:13ee::129
 d.nic.cars.		172800	IN	A	212.18.249.129
 d.nic.cars.		172800	IN	AAAA	2a04:2b00:13ff::129
+casa.			86400	IN	DS	39931 8 2 9870940F409B2A9D22AB87E5239F8A18B1C44A9B6528ECD318DD78D2 3EAC761B
 casa.			172800	IN	NS	a.nic.casa.
 casa.			172800	IN	NS	b.nic.casa.
 casa.			172800	IN	NS	c.nic.casa.
 casa.			172800	IN	NS	x.nic.casa.
 casa.			172800	IN	NS	y.nic.casa.
 casa.			172800	IN	NS	z.nic.casa.
-casa.			86400	IN	DS	39931 8 2 9870940F409B2A9D22AB87E5239F8A18B1C44A9B6528ECD318DD78D2 3EAC761B
 a.nic.casa.		172800	IN	A	37.209.192.10
 a.nic.casa.		172800	IN	AAAA	2001:dcd:1::10
 b.nic.casa.		172800	IN	A	37.209.194.10
@@ -3116,8 +3116,8 @@ catering.		172800	IN	NS	v2n1.nic.catering.
 catering.		86400	IN	DS	18272 8 2 10B5ED103AF8ACB750D87840FA7EE1E64F0ACC4ABB62DB629D72CC0E 44B4D2EB
 v0n0.nic.catering.	172800	IN	A	65.22.32.24
 v0n0.nic.catering.	172800	IN	AAAA	2a01:8840:22::24
-v0n1.nic.catering.	172800	IN	A	65.22.33.24
 v0n1.nic.catering.	172800	IN	AAAA	2a01:8840:23::24
+v0n1.nic.catering.	172800	IN	A	65.22.33.24
 v0n2.nic.catering.	172800	IN	A	65.22.34.24
 v0n2.nic.catering.	172800	IN	AAAA	2a01:8840:24::24
 v0n3.nic.catering.	172800	IN	A	161.232.16.24
@@ -3202,11 +3202,11 @@ ns2.dns.nic.cbre.	172800	IN	A	156.154.145.36
 ns2.dns.nic.cbre.	172800	IN	AAAA	2610:a1:1072::24
 ns3.dns.nic.cbre.	172800	IN	A	156.154.159.36
 ns3.dns.nic.cbre.	172800	IN	AAAA	2610:a1:1073::24
+cc.			86400	IN	DS	519 8 2 E1EC6495ABD34562E6F433DEE201E6C6A52CB10AF69C04D675DA692D 2D566897
 cc.			172800	IN	NS	ac1.nstld.com.
 cc.			172800	IN	NS	ac2.nstld.com.
 cc.			172800	IN	NS	ac3.nstld.com.
 cc.			172800	IN	NS	ac4.nstld.com.
-cc.			86400	IN	DS	519 8 2 E1EC6495ABD34562E6F433DEE201E6C6A52CB10AF69C04D675DA692D 2D566897
 cd.			172800	IN	NS	pch.nic.cd.
 cd.			172800	IN	NS	gransy-anycast1.nic.cd.
 cd.			172800	IN	NS	gransy-anycast2.nic.cd.
@@ -3454,12 +3454,12 @@ c.nic.christmas.	172800	IN	A	212.18.248.153
 c.nic.christmas.	172800	IN	AAAA	2a04:2b00:13ee::153
 d.nic.christmas.	172800	IN	A	212.18.249.153
 d.nic.christmas.	172800	IN	AAAA	2a04:2b00:13ff::153
+chrome.			86400	IN	DS	56911 8 2 C036AD5481A57EACDECF5780DE4AEC4A1C433732D50DA29A66A16436 56D065BA
 chrome.			172800	IN	NS	ns-tld1.charlestonroadregistry.com.
 chrome.			172800	IN	NS	ns-tld2.charlestonroadregistry.com.
 chrome.			172800	IN	NS	ns-tld3.charlestonroadregistry.com.
 chrome.			172800	IN	NS	ns-tld4.charlestonroadregistry.com.
 chrome.			172800	IN	NS	ns-tld5.charlestonroadregistry.com.
-chrome.			86400	IN	DS	56911 8 2 C036AD5481A57EACDECF5780DE4AEC4A1C433732D50DA29A66A16436 56D065BA
 church.			172800	IN	NS	v0n0.nic.church.
 church.			172800	IN	NS	v0n1.nic.church.
 church.			172800	IN	NS	v0n2.nic.church.
@@ -3793,8 +3793,8 @@ a.dns.cn.		172800	IN	A	203.119.25.1
 a.dns.cn.		172800	IN	AAAA	2001:dc7::1
 b.dns.cn.		172800	IN	A	203.119.26.1
 b.dns.cn.		172800	IN	AAAA	2001:dc7:1::1
-c.dns.cn.		172800	IN	A	203.119.27.1
 c.dns.cn.		172800	IN	AAAA	2001:dc7:2::1
+c.dns.cn.		172800	IN	A	203.119.27.1
 d.dns.cn.		172800	IN	A	203.119.28.1
 d.dns.cn.		172800	IN	AAAA	2001:dc7:1000::1
 e.dns.cn.		172800	IN	A	203.119.29.1
@@ -3884,13 +3884,13 @@ v2n0.nic.codes.		172800	IN	A	65.22.35.43
 v2n0.nic.codes.		172800	IN	AAAA	2a01:8840:25::43
 v2n1.nic.codes.		172800	IN	A	161.232.17.43
 v2n1.nic.codes.		172800	IN	AAAA	2a01:8840:fb::43
+coffee.			86400	IN	DS	37636 8 2 A131F5C4F1C6415C615B2B0B297CC9F97CEECB22CFA36D74270642FA 8F0EEDAB
 coffee.			172800	IN	NS	v0n0.nic.coffee.
 coffee.			172800	IN	NS	v0n1.nic.coffee.
 coffee.			172800	IN	NS	v0n2.nic.coffee.
 coffee.			172800	IN	NS	v0n3.nic.coffee.
 coffee.			172800	IN	NS	v2n0.nic.coffee.
 coffee.			172800	IN	NS	v2n1.nic.coffee.
-coffee.			86400	IN	DS	37636 8 2 A131F5C4F1C6415C615B2B0B297CC9F97CEECB22CFA36D74270642FA 8F0EEDAB
 v0n0.nic.coffee.	172800	IN	A	65.22.28.41
 v0n0.nic.coffee.	172800	IN	AAAA	2a01:8840:1e::41
 v0n1.nic.coffee.	172800	IN	A	65.22.29.41
@@ -4061,13 +4061,13 @@ v2n0.nic.company.	172800	IN	A	65.22.27.36
 v2n0.nic.company.	172800	IN	AAAA	2a01:8840:1d::36
 v2n1.nic.company.	172800	IN	A	161.232.13.36
 v2n1.nic.company.	172800	IN	AAAA	2a01:8840:f7::36
+compare.		86400	IN	DS	27319 8 2 3B57AC3D5396B250896E78B988F741BEACF93733DAF02048F86763AE A3272445
 compare.		172800	IN	NS	a.nic.compare.
 compare.		172800	IN	NS	b.nic.compare.
 compare.		172800	IN	NS	c.nic.compare.
 compare.		172800	IN	NS	x.nic.compare.
 compare.		172800	IN	NS	y.nic.compare.
 compare.		172800	IN	NS	z.nic.compare.
-compare.		86400	IN	DS	27319 8 2 3B57AC3D5396B250896E78B988F741BEACF93733DAF02048F86763AE A3272445
 a.nic.compare.		172800	IN	A	37.209.192.9
 a.nic.compare.		172800	IN	AAAA	2001:dcd:1::9
 b.nic.compare.		172800	IN	A	37.209.194.9
@@ -4149,8 +4149,8 @@ consulting.		172800	IN	NS	v0n3.nic.consulting.
 consulting.		172800	IN	NS	v2n0.nic.consulting.
 consulting.		172800	IN	NS	v2n1.nic.consulting.
 consulting.		86400	IN	DS	62590 8 2 D5E3B9150E958295E81D8760002FF9E5CFFD91F95903581E648465A2 ABCBE2F0
-v0n0.nic.consulting.	172800	IN	A	65.22.24.65
 v0n0.nic.consulting.	172800	IN	AAAA	2a01:8840:1a::65
+v0n0.nic.consulting.	172800	IN	A	65.22.24.65
 v0n1.nic.consulting.	172800	IN	A	65.22.25.65
 v0n1.nic.consulting.	172800	IN	AAAA	2a01:8840:1b::65
 v0n2.nic.consulting.	172800	IN	A	65.22.26.65
@@ -4237,11 +4237,11 @@ v2n0.nic.cool.		172800	IN	A	65.22.27.38
 v2n0.nic.cool.		172800	IN	AAAA	2a01:8840:1d::38
 v2n1.nic.cool.		172800	IN	A	161.232.13.38
 v2n1.nic.cool.		172800	IN	AAAA	2a01:8840:f7::38
+coop.			86400	IN	DS	39183 13 2 FD71E26868BF7F277DFA0800AA6F51E12E00C8B61841B35DAAE12CD8 6A34606F
 coop.			172800	IN	NS	ns01.trs-dns.com.
 coop.			172800	IN	NS	ns01.trs-dns.net.
 coop.			172800	IN	NS	ns10.trs-dns.org.
 coop.			172800	IN	NS	ns10.trs-dns.info.
-coop.			86400	IN	DS	39183 13 2 FD71E26868BF7F277DFA0800AA6F51E12E00C8B61841B35DAAE12CD8 6A34606F
 corsica.		172800	IN	NS	d.nic.fr.
 corsica.		172800	IN	NS	f.ext.nic.fr.
 corsica.		172800	IN	NS	g.ext.nic.fr.
@@ -4739,8 +4739,8 @@ dns2.nic.deal.		172800	IN	A	103.49.82.65
 dns2.nic.deal.		172800	IN	AAAA	2401:fd80:402::65
 dns3.nic.deal.		172800	IN	A	213.248.222.65
 dns3.nic.deal.		172800	IN	AAAA	2a01:618:406::65
-dns4.nic.deal.		172800	IN	A	43.230.50.65
 dns4.nic.deal.		172800	IN	AAAA	2401:fd80:406::65
+dns4.nic.deal.		172800	IN	A	43.230.50.65
 dnsa.nic.deal.		172800	IN	A	156.154.100.3
 dnsa.nic.deal.		172800	IN	AAAA	2001:502:ad09::3
 dnsb.nic.deal.		172800	IN	A	156.154.101.3
@@ -4911,8 +4911,8 @@ dentist.		172800	IN	NS	v0n3.nic.dentist.
 dentist.		172800	IN	NS	v2n0.nic.dentist.
 dentist.		172800	IN	NS	v2n1.nic.dentist.
 dentist.		86400	IN	DS	44359 8 2 7FA7576377DD2904A2DC223D4D21C8D75B394F65794AFB21CDA90BF5 6C78C8CE
-v0n0.nic.dentist.	172800	IN	A	65.22.24.27
 v0n0.nic.dentist.	172800	IN	AAAA	2a01:8840:1a::27
+v0n0.nic.dentist.	172800	IN	A	65.22.24.27
 v0n1.nic.dentist.	172800	IN	A	65.22.25.27
 v0n1.nic.dentist.	172800	IN	AAAA	2a01:8840:1b::27
 v0n2.nic.dentist.	172800	IN	A	65.22.26.27
@@ -4994,8 +4994,8 @@ diet.			172800	IN	NS	b.nic.diet.
 diet.			172800	IN	NS	c.nic.diet.
 diet.			172800	IN	NS	d.nic.diet.
 diet.			86400	IN	DS	21867 13 2 2C0A937C6B26D322943537B3322F0B09C5AD21029B9F0567EB8E46B4 67006930
-a.nic.diet.		172800	IN	A	194.169.218.145
 a.nic.diet.		172800	IN	AAAA	2001:67c:13cc::1:145
+a.nic.diet.		172800	IN	A	194.169.218.145
 b.nic.diet.		172800	IN	A	185.24.64.145
 b.nic.diet.		172800	IN	AAAA	2a04:2b00:13cc::1:145
 c.nic.diet.		172800	IN	A	212.18.248.145
@@ -5078,13 +5078,13 @@ v2n0.nic.discount.	172800	IN	A	65.22.31.57
 v2n0.nic.discount.	172800	IN	AAAA	2a01:8840:21::57
 v2n1.nic.discount.	172800	IN	A	161.232.15.57
 v2n1.nic.discount.	172800	IN	AAAA	2a01:8840:f9::57
+discover.		86400	IN	DS	11395 8 2 47124D6ED5EC3C86D3C52D6B2A4E60471E84227E9B6D8C16A6F85723 C9F5F072
 discover.		172800	IN	NS	v0n0.nic.discover.
 discover.		172800	IN	NS	v0n1.nic.discover.
 discover.		172800	IN	NS	v0n2.nic.discover.
 discover.		172800	IN	NS	v0n3.nic.discover.
 discover.		172800	IN	NS	v2n0.nic.discover.
 discover.		172800	IN	NS	v2n1.nic.discover.
-discover.		86400	IN	DS	11395 8 2 47124D6ED5EC3C86D3C52D6B2A4E60471E84227E9B6D8C16A6F85723 C9F5F072
 v0n0.nic.discover.	172800	IN	A	65.22.108.30
 v0n0.nic.discover.	172800	IN	AAAA	2a01:8840:6a::30
 v0n1.nic.discover.	172800	IN	A	65.22.109.30
@@ -5162,12 +5162,12 @@ ns4.nic.do.		172800	IN	A	204.61.216.124
 ns4.nic.do.		172800	IN	AAAA	2001:500:14:6124:ad::1
 ns5.nic.do.		172800	IN	A	190.113.65.13
 ns5.nic.do.		172800	IN	AAAA	2001:13e0:0:1::13
+docs.			86400	IN	DS	47287 8 2 7FADD5020F126BC3792E13F6190A956ABC040D7140FD0867AE9290F1 8CF5B960
 docs.			172800	IN	NS	ns-tld1.charlestonroadregistry.com.
 docs.			172800	IN	NS	ns-tld2.charlestonroadregistry.com.
 docs.			172800	IN	NS	ns-tld3.charlestonroadregistry.com.
 docs.			172800	IN	NS	ns-tld4.charlestonroadregistry.com.
 docs.			172800	IN	NS	ns-tld5.charlestonroadregistry.com.
-docs.			86400	IN	DS	47287 8 2 7FADD5020F126BC3792E13F6190A956ABC040D7140FD0867AE9290F1 8CF5B960
 doctor.			172800	IN	NS	v0n0.nic.doctor.
 doctor.			172800	IN	NS	v0n1.nic.doctor.
 doctor.			172800	IN	NS	v0n2.nic.doctor.
@@ -5245,8 +5245,8 @@ b.nic.download.		172800	IN	A	37.209.194.10
 b.nic.download.		172800	IN	AAAA	2001:dcd:2::10
 c.nic.download.		172800	IN	A	37.209.196.10
 c.nic.download.		172800	IN	AAAA	2001:dcd:3::10
-ns1.dns.nic.download.	172800	IN	A	156.154.144.50
 ns1.dns.nic.download.	172800	IN	AAAA	2610:a1:1071::32
+ns1.dns.nic.download.	172800	IN	A	156.154.144.50
 ns2.dns.nic.download.	172800	IN	A	156.154.145.50
 ns2.dns.nic.download.	172800	IN	AAAA	2610:a1:1072::32
 ns3.dns.nic.download.	172800	IN	A	156.154.159.50
@@ -5405,8 +5405,8 @@ edu.			86400	IN	DS	35663 13 2 A2E1614291831A4746B5AC52B4B345357687271E8535308274
 pendragon.cs.purdue.edu. 172800	IN	A	128.10.2.5
 gold.uog.edu.		172800	IN	A	168.123.250.66
 green.uog.edu.		172800	IN	A	168.123.250.56
-phloem.uoregon.edu.	172800	IN	A	128.223.32.35
 phloem.uoregon.edu.	172800	IN	AAAA	2001:468:d01:20::80df:2023
+phloem.uoregon.edu.	172800	IN	A	128.223.32.35
 education.		172800	IN	NS	v0n0.nic.education.
 education.		172800	IN	NS	v0n1.nic.education.
 education.		172800	IN	NS	v0n2.nic.education.
@@ -5575,8 +5575,8 @@ v0n1.nic.equipment.	172800	IN	A	65.22.33.21
 v0n1.nic.equipment.	172800	IN	AAAA	2a01:8840:23::21
 v0n2.nic.equipment.	172800	IN	A	65.22.34.21
 v0n2.nic.equipment.	172800	IN	AAAA	2a01:8840:24::21
-v0n3.nic.equipment.	172800	IN	A	161.232.16.21
 v0n3.nic.equipment.	172800	IN	AAAA	2a01:8840:fa::21
+v0n3.nic.equipment.	172800	IN	A	161.232.16.21
 v2n0.nic.equipment.	172800	IN	A	65.22.35.21
 v2n0.nic.equipment.	172800	IN	AAAA	2a01:8840:25::21
 v2n1.nic.equipment.	172800	IN	A	161.232.17.21
@@ -5822,6 +5822,7 @@ v2n0.nic.fail.		172800	IN	A	65.22.23.56
 v2n0.nic.fail.		172800	IN	AAAA	2a01:8840:19::56
 v2n1.nic.fail.		172800	IN	A	161.232.11.56
 v2n1.nic.fail.		172800	IN	AAAA	2a01:8840:f5::56
+fairwinds.		86400	IN	DS	48074 8 2 4375DA09C7286DCDE9ACC036596D3F2B9F1347E1A83F13A1E98C7E98 21D2EAD9
 fairwinds.		172800	IN	NS	dns1.nic.fairwinds.
 fairwinds.		172800	IN	NS	dns2.nic.fairwinds.
 fairwinds.		172800	IN	NS	dns3.nic.fairwinds.
@@ -5830,7 +5831,6 @@ fairwinds.		172800	IN	NS	dnsa.nic.fairwinds.
 fairwinds.		172800	IN	NS	dnsb.nic.fairwinds.
 fairwinds.		172800	IN	NS	dnsc.nic.fairwinds.
 fairwinds.		172800	IN	NS	dnsd.nic.fairwinds.
-fairwinds.		86400	IN	DS	48074 8 2 4375DA09C7286DCDE9ACC036596D3F2B9F1347E1A83F13A1E98C7E98 21D2EAD9
 dns1.nic.fairwinds.	172800	IN	A	213.248.219.135
 dns1.nic.fairwinds.	172800	IN	AAAA	2a01:618:403::135
 dns2.nic.fairwinds.	172800	IN	A	103.49.83.135
@@ -5910,8 +5910,8 @@ fans.			172800	IN	NS	c.nic.fans.
 fans.			172800	IN	NS	d.nic.fans.
 fans.			86400	IN	DS	25466 8 2 7842246F760A21E694F1D8B64754F0D5BB27EF6A33F25E2F3F2DEE26 B33B118B
 fans.			86400	IN	DS	46294 8 2 C84814F11ABFA3A32C3403CD3072AFE0CC289E7C2FD92B25EF789778 E491D680
-a.nic.fans.		172800	IN	A	194.169.218.39
 a.nic.fans.		172800	IN	AAAA	2001:67c:13cc::1:39
+a.nic.fans.		172800	IN	A	194.169.218.39
 b.nic.fans.		172800	IN	A	185.24.64.39
 b.nic.fans.		172800	IN	AAAA	2a04:2b00:13cc::1:39
 c.nic.fans.		172800	IN	A	212.18.248.39
@@ -6085,11 +6085,11 @@ j.fi.			172800	IN	A	185.159.199.190
 j.fi.			172800	IN	AAAA	2620:10a:80ac::190
 k.fi.			172800	IN	A	213.186.229.226
 k.fi.			172800	IN	AAAA	2001:14b8:188d::53
+fidelity.		86400	IN	DS	1792 8 2 8A77ACA7DA9CB3000D7DA7ABDF46182CAD3E20BD9B0FF7D685F70BC6 DCF1D6F1
 fidelity.		172800	IN	NS	a0.nic.fidelity.
 fidelity.		172800	IN	NS	a2.nic.fidelity.
 fidelity.		172800	IN	NS	b0.nic.fidelity.
 fidelity.		172800	IN	NS	c0.nic.fidelity.
-fidelity.		86400	IN	DS	1792 8 2 8A77ACA7DA9CB3000D7DA7ABDF46182CAD3E20BD9B0FF7D685F70BC6 DCF1D6F1
 a0.nic.fidelity.	172800	IN	A	65.22.112.48
 a0.nic.fidelity.	172800	IN	AAAA	2a01:8840:6e::48
 a2.nic.fidelity.	172800	IN	A	65.22.115.48
@@ -6250,13 +6250,13 @@ y.nic.fishing.		172800	IN	A	156.154.173.82
 y.nic.fishing.		172800	IN	AAAA	2610:a1:1075::1:82
 z.nic.fishing.		172800	IN	A	156.154.174.82
 z.nic.fishing.		172800	IN	AAAA	2610:a1:1076::1:82
+fit.			86400	IN	DS	61939 8 2 964CF669D1EC486A61CD6BE09167B36D5FDA20B21FF3950F4E1A2373 BEEA3E66
 fit.			172800	IN	NS	a.nic.fit.
 fit.			172800	IN	NS	b.nic.fit.
 fit.			172800	IN	NS	c.nic.fit.
 fit.			172800	IN	NS	x.nic.fit.
 fit.			172800	IN	NS	y.nic.fit.
 fit.			172800	IN	NS	z.nic.fit.
-fit.			86400	IN	DS	61939 8 2 964CF669D1EC486A61CD6BE09167B36D5FDA20B21FF3950F4E1A2373 BEEA3E66
 a.nic.fit.		172800	IN	A	37.209.192.10
 a.nic.fit.		172800	IN	AAAA	2001:dcd:1::10
 b.nic.fit.		172800	IN	A	37.209.194.10
@@ -6338,8 +6338,8 @@ v0n0.nic.flights.	172800	IN	A	65.22.28.31
 v0n0.nic.flights.	172800	IN	AAAA	2a01:8840:1e::31
 v0n1.nic.flights.	172800	IN	A	65.22.29.31
 v0n1.nic.flights.	172800	IN	AAAA	2a01:8840:1f::31
-v0n2.nic.flights.	172800	IN	A	65.22.30.31
 v0n2.nic.flights.	172800	IN	AAAA	2a01:8840:20::31
+v0n2.nic.flights.	172800	IN	A	65.22.30.31
 v0n3.nic.flights.	172800	IN	A	161.232.14.31
 v0n3.nic.flights.	172800	IN	AAAA	2a01:8840:f8::31
 v2n0.nic.flights.	172800	IN	A	65.22.31.31
@@ -6423,12 +6423,12 @@ e.nic.fm.		172800	IN	A	204.61.216.137
 e.nic.fm.		172800	IN	AAAA	2001:500:14:6137:ad::1
 f.nic.fm.		172800	IN	A	206.51.254.3
 f.nic.fm.		172800	IN	AAAA	2620:171:804:ad2::3
+fo.			86400	IN	DS	6691 8 2 A752CEAAE4E28B4232244E5486D55889F117A15B81D3128CE7E9359F 1D47A445
+fo.			86400	IN	DS	14231 8 2 2828B71E13A64B57B7BB68C56519D583597BEC04EF2721D967622223 F4CCF36B
 fo.			172800	IN	NS	a.nic.fo.
 fo.			172800	IN	NS	b.nic.fo.
 fo.			172800	IN	NS	c.nic.fo.
 fo.			172800	IN	NS	d.nic.fo.
-fo.			86400	IN	DS	6691 8 2 A752CEAAE4E28B4232244E5486D55889F117A15B81D3128CE7E9359F 1D47A445
-fo.			86400	IN	DS	14231 8 2 2828B71E13A64B57B7BB68C56519D583597BEC04EF2721D967622223 F4CCF36B
 a.nic.fo.		172800	IN	A	194.169.218.27
 a.nic.fo.		172800	IN	AAAA	2001:67c:13cc::1:27
 b.nic.fo.		172800	IN	A	185.24.64.27
@@ -6505,13 +6505,13 @@ v2n0.nic.forex.		172800	IN	A	65.22.31.65
 v2n0.nic.forex.		172800	IN	AAAA	2a01:8840:21::65
 v2n1.nic.forex.		172800	IN	A	161.232.15.65
 v2n1.nic.forex.		172800	IN	AAAA	2a01:8840:f9::65
+forsale.		86400	IN	DS	57781 8 2 B782D732FE1E21301D1CF866096D3293925AB1E839FFC580591CB7FF 8EF63983
 forsale.		172800	IN	NS	v0n0.nic.forsale.
 forsale.		172800	IN	NS	v0n1.nic.forsale.
 forsale.		172800	IN	NS	v0n2.nic.forsale.
 forsale.		172800	IN	NS	v0n3.nic.forsale.
 forsale.		172800	IN	NS	v2n0.nic.forsale.
 forsale.		172800	IN	NS	v2n1.nic.forsale.
-forsale.		86400	IN	DS	57781 8 2 B782D732FE1E21301D1CF866096D3293925AB1E839FFC580591CB7FF 8EF63983
 v0n0.nic.forsale.	172800	IN	A	65.22.32.53
 v0n0.nic.forsale.	172800	IN	AAAA	2a01:8840:22::53
 v0n1.nic.forsale.	172800	IN	A	65.22.33.53
@@ -6593,8 +6593,8 @@ ns-ht.nic.fr.		172800	IN	A	194.0.9.1
 ns-ht.nic.fr.		172800	IN	AAAA	2001:678:c::1
 ns-ma.nic.fr.		172800	IN	A	194.0.9.1
 ns-ma.nic.fr.		172800	IN	AAAA	2001:678:c::1
-ns-mr.nic.fr.		172800	IN	A	194.0.9.1
 ns-mr.nic.fr.		172800	IN	AAAA	2001:678:c::1
+ns-mr.nic.fr.		172800	IN	A	194.0.9.1
 ns-sn.nic.fr.		172800	IN	A	194.0.9.1
 ns-sn.nic.fr.		172800	IN	AAAA	2001:678:c::1
 ns2.nic.fr.		172800	IN	A	192.93.0.4
@@ -6679,8 +6679,8 @@ a.nic.frontier.		172800	IN	A	37.209.192.9
 a.nic.frontier.		172800	IN	AAAA	2001:dcd:1::9
 b.nic.frontier.		172800	IN	A	37.209.194.9
 b.nic.frontier.		172800	IN	AAAA	2001:dcd:2::9
-c.nic.frontier.		172800	IN	A	37.209.196.9
 c.nic.frontier.		172800	IN	AAAA	2001:dcd:3::9
+c.nic.frontier.		172800	IN	A	37.209.196.9
 ns1.dns.nic.frontier.	172800	IN	A	156.154.144.64
 ns1.dns.nic.frontier.	172800	IN	AAAA	2610:a1:1071::40
 ns2.dns.nic.frontier.	172800	IN	A	156.154.145.64
@@ -6763,13 +6763,13 @@ v2n0.nic.furniture.	172800	IN	A	65.22.35.59
 v2n0.nic.furniture.	172800	IN	AAAA	2a01:8840:25::59
 v2n1.nic.furniture.	172800	IN	A	161.232.17.59
 v2n1.nic.furniture.	172800	IN	AAAA	2a01:8840:fb::59
+futbol.			86400	IN	DS	56971 8 2 BE9582AD283374F983057455CF2068505A0E6BD69DDD89EA2A3EA74F 380E2AE1
 futbol.			172800	IN	NS	v0n0.nic.futbol.
 futbol.			172800	IN	NS	v0n1.nic.futbol.
 futbol.			172800	IN	NS	v0n2.nic.futbol.
 futbol.			172800	IN	NS	v0n3.nic.futbol.
 futbol.			172800	IN	NS	v2n0.nic.futbol.
 futbol.			172800	IN	NS	v2n1.nic.futbol.
-futbol.			86400	IN	DS	56971 8 2 BE9582AD283374F983057455CF2068505A0E6BD69DDD89EA2A3EA74F 380E2AE1
 v0n0.nic.futbol.	172800	IN	A	65.22.28.60
 v0n0.nic.futbol.	172800	IN	AAAA	2a01:8840:1e::60
 v0n1.nic.futbol.	172800	IN	A	65.22.29.60
@@ -7333,12 +7333,12 @@ b0.nic.goodyear.	172800	IN	A	65.22.121.41
 b0.nic.goodyear.	172800	IN	AAAA	2a01:8840:77::41
 c0.nic.goodyear.	172800	IN	A	65.22.122.41
 c0.nic.goodyear.	172800	IN	AAAA	2a01:8840:78::41
+goog.			86400	IN	DS	8029 8 2 01509DC8D2D79E32F9A9C7F9845FDF26E4C4B7B2D6040E0D9381EBAB E5331801
 goog.			172800	IN	NS	ns-tld1.charlestonroadregistry.com.
 goog.			172800	IN	NS	ns-tld2.charlestonroadregistry.com.
 goog.			172800	IN	NS	ns-tld3.charlestonroadregistry.com.
 goog.			172800	IN	NS	ns-tld4.charlestonroadregistry.com.
 goog.			172800	IN	NS	ns-tld5.charlestonroadregistry.com.
-goog.			86400	IN	DS	8029 8 2 01509DC8D2D79E32F9A9C7F9845FDF26E4C4B7B2D6040E0D9381EBAB E5331801
 google.			172800	IN	NS	ns-tld1.charlestonroadregistry.com.
 google.			172800	IN	NS	ns-tld2.charlestonroadregistry.com.
 google.			172800	IN	NS	ns-tld3.charlestonroadregistry.com.
@@ -7672,10 +7672,10 @@ v2n0.nic.guru.		172800	IN	A	65.22.31.36
 v2n0.nic.guru.		172800	IN	AAAA	2a01:8840:21::36
 v2n1.nic.guru.		172800	IN	A	161.232.15.36
 v2n1.nic.guru.		172800	IN	AAAA	2a01:8840:f9::36
+gw.			86400	IN	DS	31518 10 2 CAE77FE2299B3A08A4C78B400327C2A62BF65421D4BD98836228800C 3B0722AA
 gw.			172800	IN	NS	h.dns.pt.
 gw.			172800	IN	NS	gw01.dns.pt.
 gw.			172800	IN	NS	gw03.dns.pt.
-gw.			86400	IN	DS	31518 10 2 CAE77FE2299B3A08A4C78B400327C2A62BF65421D4BD98836228800C 3B0722AA
 gy.			172800	IN	NS	a.lactld.org.
 gy.			172800	IN	NS	gy-ns.anycast.pch.net.
 gy.			86400	IN	DS	50885 8 2 6B06025ECCB7EFB21793E58AFD2CE16D5949884F4AC352047DACCD84 1627A3DF
@@ -7837,8 +7837,8 @@ a2.nic.helsinki.	172800	IN	A	65.22.223.33
 a2.nic.helsinki.	172800	IN	AAAA	2a01:8840:d9::33
 b0.nic.helsinki.	172800	IN	A	65.22.221.33
 b0.nic.helsinki.	172800	IN	AAAA	2a01:8840:d7::33
-c0.nic.helsinki.	172800	IN	A	65.22.222.33
 c0.nic.helsinki.	172800	IN	AAAA	2a01:8840:d8::33
+c0.nic.helsinki.	172800	IN	A	65.22.222.33
 here.			172800	IN	NS	ns-tld1.charlestonroadregistry.com.
 here.			172800	IN	NS	ns-tld2.charlestonroadregistry.com.
 here.			172800	IN	NS	ns-tld3.charlestonroadregistry.com.
@@ -7887,7 +7887,7 @@ hk.			172800	IN	NS	v.hkirc.net.hk.
 hk.			172800	IN	NS	x.hkirc.net.hk.
 hk.			172800	IN	NS	y.hkirc.net.hk.
 hk.			172800	IN	NS	z.hkirc.net.hk.
-hk.			86400	IN	DS	52069 8 2 B834325AACD5B3555F37BDA585F9D6B877691AC4D07F40F8C6C1866D 7CA125F8
+hk.			86400	IN	DS	11209 8 2 87B3704EFC01844572EA103F0379FF94E889B703ED877AFBD6868F4A 9ABAB725
 ns2.cuhk.edu.hk.	172800	IN	A	137.189.6.21
 ns2.cuhk.edu.hk.	172800	IN	AAAA	2405:3000:3:6::15
 c.hkirc.net.hk.		172800	IN	A	203.119.2.218
@@ -7998,8 +7998,8 @@ homedepot.		172800	IN	NS	c0.nic.homedepot.
 homedepot.		86400	IN	DS	41296 8 2 547D577CB0C59BC0FDCA6D4A26AB5FA73588F9F7BA554A6ADFFF6B31 BA056E45
 a0.nic.homedepot.	172800	IN	A	65.22.192.1
 a0.nic.homedepot.	172800	IN	AAAA	2a01:8840:ba::1
-a2.nic.homedepot.	172800	IN	A	65.22.195.1
 a2.nic.homedepot.	172800	IN	AAAA	2a01:8840:bd::1
+a2.nic.homedepot.	172800	IN	A	65.22.195.1
 b0.nic.homedepot.	172800	IN	A	65.22.193.1
 b0.nic.homedepot.	172800	IN	AAAA	2a01:8840:bb::1
 c0.nic.homedepot.	172800	IN	A	65.22.194.1
@@ -8080,13 +8080,13 @@ y.nic.horse.		172800	IN	A	156.154.173.82
 y.nic.horse.		172800	IN	AAAA	2610:a1:1075::1:82
 z.nic.horse.		172800	IN	A	156.154.174.82
 z.nic.horse.		172800	IN	AAAA	2610:a1:1076::1:82
+hospital.		86400	IN	DS	53629 8 2 5CE9EA127A6A20BA0171A93B41716DC419367AFFE7B5D9445CEB1C4C 3A8252BF
 hospital.		172800	IN	NS	v0n0.nic.hospital.
 hospital.		172800	IN	NS	v0n1.nic.hospital.
 hospital.		172800	IN	NS	v0n2.nic.hospital.
 hospital.		172800	IN	NS	v0n3.nic.hospital.
 hospital.		172800	IN	NS	v2n0.nic.hospital.
 hospital.		172800	IN	NS	v2n1.nic.hospital.
-hospital.		86400	IN	DS	53629 8 2 5CE9EA127A6A20BA0171A93B41716DC419367AFFE7B5D9445CEB1C4C 3A8252BF
 v0n0.nic.hospital.	172800	IN	A	65.22.20.29
 v0n0.nic.hospital.	172800	IN	AAAA	2a01:8840:16::29
 v0n1.nic.hospital.	172800	IN	A	65.22.21.29
@@ -8170,6 +8170,8 @@ ns2.dns.nic.hotels.	172800	IN	A	156.154.170.3
 ns2.dns.nic.hotels.	172800	IN	AAAA	2610:a1:1072::1:3
 ns3.dns.nic.hotels.	172800	IN	A	156.154.171.3
 ns3.dns.nic.hotels.	172800	IN	AAAA	2610:a1:1073::1:3
+hotmail.		86400	IN	DS	12876 8 2 5D35F9E8561CE9835FBDBCD44FD9F80C93D5412827694BD7B17BC147 7A8E70AB
+hotmail.		86400	IN	DS	30586 8 2 C055D04AC9301BFF85AF9424F6D368D206D7E4786813A22FD3CCEAA6 928F50CC
 hotmail.		172800	IN	NS	dns1.nic.hotmail.
 hotmail.		172800	IN	NS	dns2.nic.hotmail.
 hotmail.		172800	IN	NS	dns3.nic.hotmail.
@@ -8178,8 +8180,6 @@ hotmail.		172800	IN	NS	dnsa.nic.hotmail.
 hotmail.		172800	IN	NS	dnsb.nic.hotmail.
 hotmail.		172800	IN	NS	dnsc.nic.hotmail.
 hotmail.		172800	IN	NS	dnsd.nic.hotmail.
-hotmail.		86400	IN	DS	12876 8 2 5D35F9E8561CE9835FBDBCD44FD9F80C93D5412827694BD7B17BC147 7A8E70AB
-hotmail.		86400	IN	DS	30586 8 2 C055D04AC9301BFF85AF9424F6D368D206D7E4786813A22FD3CCEAA6 928F50CC
 dns1.nic.hotmail.	172800	IN	A	213.248.219.131
 dns1.nic.hotmail.	172800	IN	AAAA	2a01:618:403::131
 dns2.nic.hotmail.	172800	IN	A	103.49.83.131
@@ -8335,6 +8335,7 @@ y.nic.ibm.		172800	IN	A	156.154.173.82
 y.nic.ibm.		172800	IN	AAAA	2610:a1:1075::1:82
 z.nic.ibm.		172800	IN	A	156.154.174.82
 z.nic.ibm.		172800	IN	AAAA	2610:a1:1076::1:82
+icbc.			86400	IN	DS	52120 8 2 36FD8ACB79ED5963ABD523BB73B5C9FA39F8D206ED2488436D1795B1 228766EE
 icbc.			172800	IN	NS	a.zdnscloud.cn.
 icbc.			172800	IN	NS	b.zdnscloud.cn.
 icbc.			172800	IN	NS	c.zdnscloud.com.
@@ -8343,7 +8344,6 @@ icbc.			172800	IN	NS	f.zdnscloud.cn.
 icbc.			172800	IN	NS	g.zdnscloud.com.
 icbc.			172800	IN	NS	i.zdnscloud.cn.
 icbc.			172800	IN	NS	j.zdnscloud.com.
-icbc.			86400	IN	DS	52120 8 2 36FD8ACB79ED5963ABD523BB73B5C9FA39F8D206ED2488436D1795B1 228766EE
 ice.			172800	IN	NS	a0.nic.ice.
 ice.			172800	IN	NS	a2.nic.ice.
 ice.			172800	IN	NS	b0.nic.ice.
@@ -8422,8 +8422,8 @@ dns3.nic.ieee.		172800	IN	A	213.248.223.125
 dns3.nic.ieee.		172800	IN	AAAA	2a01:618:407::125
 dns4.nic.ieee.		172800	IN	A	43.230.51.125
 dns4.nic.ieee.		172800	IN	AAAA	2401:fd80:407::125
-dnsa.nic.ieee.		172800	IN	A	156.154.100.3
 dnsa.nic.ieee.		172800	IN	AAAA	2001:502:ad09::3
+dnsa.nic.ieee.		172800	IN	A	156.154.100.3
 dnsb.nic.ieee.		172800	IN	A	156.154.101.3
 dnsb.nic.ieee.		172800	IN	AAAA	2001:502:2eda::3
 dnsc.nic.ieee.		172800	IN	A	156.154.102.3
@@ -8676,13 +8676,13 @@ y.nic.ink.		172800	IN	A	156.154.173.82
 y.nic.ink.		172800	IN	AAAA	2610:a1:1075::1:82
 z.nic.ink.		172800	IN	A	156.154.174.82
 z.nic.ink.		172800	IN	AAAA	2610:a1:1076::1:82
+institute.		86400	IN	DS	46447 8 2 1068CBCEF5B14E4B888A50B79E38B75630C1DDA2067D1AA13640A615 8E984C6C
 institute.		172800	IN	NS	v0n0.nic.institute.
 institute.		172800	IN	NS	v0n1.nic.institute.
 institute.		172800	IN	NS	v0n2.nic.institute.
 institute.		172800	IN	NS	v0n3.nic.institute.
 institute.		172800	IN	NS	v2n0.nic.institute.
 institute.		172800	IN	NS	v2n1.nic.institute.
-institute.		86400	IN	DS	46447 8 2 1068CBCEF5B14E4B888A50B79E38B75630C1DDA2067D1AA13640A615 8E984C6C
 v0n0.nic.institute.	172800	IN	A	65.22.32.13
 v0n0.nic.institute.	172800	IN	AAAA	2a01:8840:22::13
 v0n1.nic.institute.	172800	IN	A	65.22.33.13
@@ -9273,12 +9273,12 @@ ns5.dns.nic.jpmorgan.	172800	IN	A	156.154.157.92
 ns5.dns.nic.jpmorgan.	172800	IN	AAAA	2610:a1:1075::5c
 ns6.dns.nic.jpmorgan.	172800	IN	A	156.154.158.92
 ns6.dns.nic.jpmorgan.	172800	IN	AAAA	2610:a1:1076::5c
+jprs.			86400	IN	DS	1915 8 2 D2D8B07B59B3127E2890A593A1424CBA519989A20D39A1809B860314 A6BEC199
 jprs.			172800	IN	NS	tld1.nic.jprs.
 jprs.			172800	IN	NS	tld2.nic.jprs.
 jprs.			172800	IN	NS	tld3.nic.jprs.
 jprs.			172800	IN	NS	tld4.nic.jprs.
 jprs.			172800	IN	NS	tld5.nic.jprs.
-jprs.			86400	IN	DS	1915 8 2 D2D8B07B59B3127E2890A593A1424CBA519989A20D39A1809B860314 A6BEC199
 tld1.nic.jprs.		172800	IN	A	103.47.2.1
 tld1.nic.jprs.		172800	IN	AAAA	2001:dda::1
 tld2.nic.jprs.		172800	IN	A	117.104.133.16
@@ -9438,11 +9438,11 @@ b0.nic.kids.		172800	IN	A	65.22.173.17
 b0.nic.kids.		172800	IN	AAAA	2a01:8840:a7::17
 c0.nic.kids.		172800	IN	A	65.22.174.17
 c0.nic.kids.		172800	IN	AAAA	2a01:8840:a8::17
+kim.			86400	IN	DS	12277 8 2 BA18A744991A561AB09A464FF96864573DB04FD61A29E9D37F755198 9E7E5535
 kim.			172800	IN	NS	a0.nic.kim.
 kim.			172800	IN	NS	a2.nic.kim.
 kim.			172800	IN	NS	b0.nic.kim.
 kim.			172800	IN	NS	c0.nic.kim.
-kim.			86400	IN	DS	12277 8 2 BA18A744991A561AB09A464FF96864573DB04FD61A29E9D37F755198 9E7E5535
 a0.nic.kim.		172800	IN	A	65.22.28.1
 a0.nic.kim.		172800	IN	AAAA	2a01:8840:1e::1
 a2.nic.kim.		172800	IN	A	65.22.31.1
@@ -9601,8 +9601,8 @@ krd.			172800	IN	NS	x.nic.krd.
 krd.			172800	IN	NS	y.nic.krd.
 krd.			172800	IN	NS	z.nic.krd.
 krd.			86400	IN	DS	62344 8 2 5A1637513252BE2E160BAFA8E86C853914D8418598064DC8A9E23A6C A266BEDD
-a.nic.krd.		172800	IN	A	37.209.192.10
 a.nic.krd.		172800	IN	AAAA	2001:dcd:1::10
+a.nic.krd.		172800	IN	A	37.209.192.10
 b.nic.krd.		172800	IN	A	37.209.194.10
 b.nic.krd.		172800	IN	AAAA	2001:dcd:2::10
 c.nic.krd.		172800	IN	A	37.209.196.10
@@ -9764,8 +9764,8 @@ b.nic.lanxess.		172800	IN	A	37.209.194.9
 b.nic.lanxess.		172800	IN	AAAA	2001:dcd:2::9
 c.nic.lanxess.		172800	IN	A	37.209.196.9
 c.nic.lanxess.		172800	IN	AAAA	2001:dcd:3::9
-ns1.dns.nic.lanxess.	172800	IN	A	156.154.144.101
 ns1.dns.nic.lanxess.	172800	IN	AAAA	2610:a1:1071::65
+ns1.dns.nic.lanxess.	172800	IN	A	156.154.144.101
 ns2.dns.nic.lanxess.	172800	IN	A	156.154.145.101
 ns2.dns.nic.lanxess.	172800	IN	AAAA	2610:a1:1072::65
 ns3.dns.nic.lanxess.	172800	IN	A	156.154.159.101
@@ -9847,8 +9847,8 @@ lawyer.			172800	IN	NS	v0n3.nic.lawyer.
 lawyer.			172800	IN	NS	v2n0.nic.lawyer.
 lawyer.			172800	IN	NS	v2n1.nic.lawyer.
 lawyer.			86400	IN	DS	24952 8 2 07F6239A01F7CAB022DB3F5773EA1F03BCF6780E4F87DE8AFD4F9388 3D19EBF8
-v0n0.nic.lawyer.	172800	IN	A	65.22.24.14
 v0n0.nic.lawyer.	172800	IN	AAAA	2a01:8840:1a::14
+v0n0.nic.lawyer.	172800	IN	A	65.22.24.14
 v0n1.nic.lawyer.	172800	IN	A	65.22.25.14
 v0n1.nic.lawyer.	172800	IN	AAAA	2a01:8840:1b::14
 v0n2.nic.lawyer.	172800	IN	A	65.22.26.14
@@ -9930,11 +9930,11 @@ leclerc.		172800	IN	NS	d.nic.fr.
 leclerc.		172800	IN	NS	f.ext.nic.fr.
 leclerc.		172800	IN	NS	g.ext.nic.fr.
 leclerc.		86400	IN	DS	56243 13 2 E6CD61FE33323D5B27B16BCB952512801AE7E4F4C860D733EB9148E4 09811A37
+lefrak.			86400	IN	DS	13552 8 2 DFE80636FC126C19C1AF2FF130E361CB22B4F33D97A48CA25FE7C81E E351796E
 lefrak.			172800	IN	NS	a0.nic.lefrak.
 lefrak.			172800	IN	NS	a2.nic.lefrak.
 lefrak.			172800	IN	NS	b0.nic.lefrak.
 lefrak.			172800	IN	NS	c0.nic.lefrak.
-lefrak.			86400	IN	DS	13552 8 2 DFE80636FC126C19C1AF2FF130E361CB22B4F33D97A48CA25FE7C81E E351796E
 a0.nic.lefrak.		172800	IN	A	65.22.112.58
 a0.nic.lefrak.		172800	IN	AAAA	2a01:8840:6e::58
 a2.nic.lefrak.		172800	IN	A	65.22.115.58
@@ -10015,12 +10015,12 @@ e.nic.li.		172800	IN	A	194.0.17.1
 e.nic.li.		172800	IN	AAAA	2001:678:3::1
 f.nic.li.		172800	IN	A	194.146.106.14
 f.nic.li.		172800	IN	AAAA	2001:67c:1010:3::53
+lidl.			86400	IN	DS	25851 13 2 1AA0941E7D1538497268EE853423361989C3B0D9A8F2D3DA4E3F3BA0 521E24E9
+lidl.			86400	IN	DS	44022 13 2 031250E5D00E613D5044B944A8F5D9E88FA4F803EAE5F887C1670E0A 8BCFFC97
 lidl.			172800	IN	NS	a.nic.lidl.
 lidl.			172800	IN	NS	b.nic.lidl.
 lidl.			172800	IN	NS	c.nic.lidl.
 lidl.			172800	IN	NS	d.nic.lidl.
-lidl.			86400	IN	DS	25851 13 2 1AA0941E7D1538497268EE853423361989C3B0D9A8F2D3DA4E3F3BA0 521E24E9
-lidl.			86400	IN	DS	44022 13 2 031250E5D00E613D5044B944A8F5D9E88FA4F803EAE5F887C1670E0A 8BCFFC97
 a.nic.lidl.		172800	IN	A	194.169.218.91
 a.nic.lidl.		172800	IN	AAAA	2001:67c:13cc::1:91
 b.nic.lidl.		172800	IN	A	185.24.64.91
@@ -10188,8 +10188,8 @@ c.nic.lincoln.		172800	IN	A	37.209.196.9
 c.nic.lincoln.		172800	IN	AAAA	2001:dcd:3::9
 ns1.dns.nic.lincoln.	172800	IN	A	156.154.144.105
 ns1.dns.nic.lincoln.	172800	IN	AAAA	2610:a1:1071::69
-ns2.dns.nic.lincoln.	172800	IN	A	156.154.145.105
 ns2.dns.nic.lincoln.	172800	IN	AAAA	2610:a1:1072::69
+ns2.dns.nic.lincoln.	172800	IN	A	156.154.145.105
 ns3.dns.nic.lincoln.	172800	IN	A	156.154.159.105
 ns3.dns.nic.lincoln.	172800	IN	AAAA	2610:a1:1073::69
 link.			172800	IN	NS	ns01.trs-dns.com.
@@ -10357,12 +10357,12 @@ c.nic.lol.		172800	IN	A	212.18.248.146
 c.nic.lol.		172800	IN	AAAA	2a04:2b00:13ee::146
 d.nic.lol.		172800	IN	A	212.18.249.146
 d.nic.lol.		172800	IN	AAAA	2a04:2b00:13ff::146
+london.			86400	IN	DS	9956 8 2 DDED8BEE7362BBBF9F4186B413C901FF293F5897412FD92E5EF50776 5D0A6443
+london.			86400	IN	DS	17464 8 2 BC991B8AAF8A17D5328D74CF6439BF4EC08B21A2968308AF2316F012 05CDAB09
 london.			172800	IN	NS	a.nic.london.
 london.			172800	IN	NS	b.nic.london.
 london.			172800	IN	NS	c.nic.london.
 london.			172800	IN	NS	d.nic.london.
-london.			86400	IN	DS	9956 8 2 DDED8BEE7362BBBF9F4186B413C901FF293F5897412FD92E5EF50776 5D0A6443
-london.			86400	IN	DS	17464 8 2 BC991B8AAF8A17D5328D74CF6439BF4EC08B21A2968308AF2316F012 05CDAB09
 a.nic.london.		172800	IN	A	194.169.218.141
 a.nic.london.		172800	IN	AAAA	2001:67c:13cc::1:141
 b.nic.london.		172800	IN	A	185.24.64.141
@@ -10433,13 +10433,13 @@ ls.			86400	IN	DS	724 8 2 AE6A33B121B3191899E158C63C5FF51F8FF6C4C728617C65C91207
 ls.			86400	IN	DS	724 8 4 942FEF26DC403DF85B9ED8F6931DE23AADEDD511267DE453F55339AE D1F9A9BE2B9C916512D2270B6AC4A6FA5085FA36
 ns1.nic.ls.		172800	IN	A	196.43.249.1
 ns2.nic.ls.		172800	IN	A	196.11.175.1
+lt.			86400	IN	DS	1765 13 2 CD9C628A13B8D780E3E2FB66EF6252F1127412D33C54D582E16C74A8 6FAECB17
 lt.			172800	IN	NS	a.tld.lt.
 lt.			172800	IN	NS	b.tld.lt.
 lt.			172800	IN	NS	c.tld.lt.
 lt.			172800	IN	NS	d.tld.lt.
 lt.			172800	IN	NS	e.tld.lt.
 lt.			172800	IN	NS	f.tld.lt.
-lt.			86400	IN	DS	1765 13 2 CD9C628A13B8D780E3E2FB66EF6252F1127412D33C54D582E16C74A8 6FAECB17
 a.tld.lt.		172800	IN	A	185.150.40.131
 b.tld.lt.		172800	IN	A	194.0.20.1
 b.tld.lt.		172800	IN	AAAA	2001:678:19::1
@@ -10603,13 +10603,13 @@ madrid.			172800	IN	NS	anycast10.irondns.net.
 madrid.			172800	IN	NS	anycast23.irondns.net.
 madrid.			172800	IN	NS	anycast24.irondns.net.
 madrid.			86400	IN	DS	54534 10 2 B04CBF4DF277FB7AB0799B9CCE1469E120DF69CAAAE1118DAC9C408A 970E35CC
+maif.			86400	IN	DS	23521 8 2 9BA0FE20840ECE2FF7793F00A66CE5457904D0549526C8454B0CFEC4 A697B59C
 maif.			172800	IN	NS	v0n0.nic.maif.
 maif.			172800	IN	NS	v0n1.nic.maif.
 maif.			172800	IN	NS	v0n2.nic.maif.
 maif.			172800	IN	NS	v0n3.nic.maif.
 maif.			172800	IN	NS	v2n0.nic.maif.
 maif.			172800	IN	NS	v2n1.nic.maif.
-maif.			86400	IN	DS	23521 8 2 9BA0FE20840ECE2FF7793F00A66CE5457904D0549526C8454B0CFEC4 A697B59C
 v0n0.nic.maif.		172800	IN	A	65.22.108.5
 v0n0.nic.maif.		172800	IN	AAAA	2a01:8840:6a::5
 v0n1.nic.maif.		172800	IN	A	65.22.109.5
@@ -10684,12 +10684,12 @@ mango.			172800	IN	NS	anycast10.irondns.net.
 mango.			172800	IN	NS	anycast23.irondns.net.
 mango.			172800	IN	NS	anycast24.irondns.net.
 mango.			86400	IN	DS	42309 10 2 3AFD388DCC7DE7AD4FA84EC0F897B59FAEF31877F80EF4D55E5ACBDF D8AB98DE
+map.			86400	IN	DS	16600 8 2 2B0DBAFC4EAFA98FBED02ADB2FF33C9AF7666F2F9910A141573F5113 97393A4B
 map.			172800	IN	NS	ns-tld1.charlestonroadregistry.com.
 map.			172800	IN	NS	ns-tld2.charlestonroadregistry.com.
 map.			172800	IN	NS	ns-tld3.charlestonroadregistry.com.
 map.			172800	IN	NS	ns-tld4.charlestonroadregistry.com.
 map.			172800	IN	NS	ns-tld5.charlestonroadregistry.com.
-map.			86400	IN	DS	16600 8 2 2B0DBAFC4EAFA98FBED02ADB2FF33C9AF7666F2F9910A141573F5113 97393A4B
 market.			172800	IN	NS	v0n0.nic.market.
 market.			172800	IN	NS	v0n1.nic.market.
 market.			172800	IN	NS	v0n2.nic.market.
@@ -10769,8 +10769,8 @@ marshalls.		172800	IN	NS	ns3.dns.nic.marshalls.
 marshalls.		86400	IN	DS	53986 8 2 C616816A6077BD3E6E38BC929C17E557DEDE9DB0E541CDF3A196D699 EAAE729A
 a.nic.marshalls.	172800	IN	A	37.209.192.9
 a.nic.marshalls.	172800	IN	AAAA	2001:dcd:1::9
-b.nic.marshalls.	172800	IN	A	37.209.194.9
 b.nic.marshalls.	172800	IN	AAAA	2001:dcd:2::9
+b.nic.marshalls.	172800	IN	A	37.209.194.9
 c.nic.marshalls.	172800	IN	A	37.209.196.9
 c.nic.marshalls.	172800	IN	AAAA	2001:dcd:3::9
 ns1.dns.nic.marshalls.	172800	IN	A	156.154.144.108
@@ -10852,12 +10852,12 @@ nsr.dns.md.		172800	IN	A	89.32.236.165
 nsr.dns.md.		172800	IN	AAAA	2a00:c5a0:0:aaaa:89:32:236:165
 nsa.tld.md.		172800	IN	A	185.108.181.191
 nsb.tld.md.		172800	IN	A	185.108.181.192
+me.			86400	IN	DS	45352 8 2 7708C8A6D5D72B63214BBFF50CB54553F7E07A1FA5E9074BD8D63C43 102D8559
 me.			172800	IN	NS	a0.nic.me.
 me.			172800	IN	NS	a2.nic.me.
 me.			172800	IN	NS	b0.nic.me.
 me.			172800	IN	NS	b2.nic.me.
 me.			172800	IN	NS	c0.nic.me.
-me.			86400	IN	DS	45352 8 2 7708C8A6D5D72B63214BBFF50CB54553F7E07A1FA5E9074BD8D63C43 102D8559
 a0.nic.me.		172800	IN	A	199.253.59.1
 a0.nic.me.		172800	IN	AAAA	2001:500:53::1
 a2.nic.me.		172800	IN	A	199.249.119.1
@@ -10937,12 +10937,12 @@ y.nic.melbourne.	172800	IN	A	156.154.173.82
 y.nic.melbourne.	172800	IN	AAAA	2610:a1:1075::1:82
 z.nic.melbourne.	172800	IN	A	156.154.174.82
 z.nic.melbourne.	172800	IN	AAAA	2610:a1:1076::1:82
+meme.			86400	IN	DS	12857 8 2 58B9E8925215859C971BD949C9DBD299900C9D017211FB30282A3BE9 D8E7ABF8
 meme.			172800	IN	NS	ns-tld1.charlestonroadregistry.com.
 meme.			172800	IN	NS	ns-tld2.charlestonroadregistry.com.
 meme.			172800	IN	NS	ns-tld3.charlestonroadregistry.com.
 meme.			172800	IN	NS	ns-tld4.charlestonroadregistry.com.
 meme.			172800	IN	NS	ns-tld5.charlestonroadregistry.com.
-meme.			86400	IN	DS	12857 8 2 58B9E8925215859C971BD949C9DBD299900C9D017211FB30282A3BE9 D8E7ABF8
 memorial.		172800	IN	NS	v0n0.nic.memorial.
 memorial.		172800	IN	NS	v0n1.nic.memorial.
 memorial.		172800	IN	NS	v0n2.nic.memorial.
@@ -11108,13 +11108,13 @@ c.nic.mini.		172800	IN	A	212.18.248.95
 c.nic.mini.		172800	IN	AAAA	2a04:2b00:13ee::95
 d.nic.mini.		172800	IN	A	212.18.249.95
 d.nic.mini.		172800	IN	AAAA	2a04:2b00:13ff::95
+mint.			86400	IN	DS	20665 8 2 61E6470C8593C69E908195DB6D54F96E47BBFD80E61FA706E4263AFC 6AC810A6
 mint.			172800	IN	NS	a.nic.mint.
 mint.			172800	IN	NS	b.nic.mint.
 mint.			172800	IN	NS	c.nic.mint.
 mint.			172800	IN	NS	ns4.dns.nic.mint.
 mint.			172800	IN	NS	ns5.dns.nic.mint.
 mint.			172800	IN	NS	ns6.dns.nic.mint.
-mint.			86400	IN	DS	20665 8 2 61E6470C8593C69E908195DB6D54F96E47BBFD80E61FA706E4263AFC 6AC810A6
 a.nic.mint.		172800	IN	A	37.209.192.9
 a.nic.mint.		172800	IN	AAAA	2001:dcd:1::9
 b.nic.mint.		172800	IN	A	37.209.194.9
@@ -11192,8 +11192,8 @@ b.ns.nic.mls.		172800	IN	A	185.159.198.8
 b.ns.nic.mls.		172800	IN	AAAA	2620:10a:80ab::8
 c.ns.nic.mls.		172800	IN	A	45.142.220.101
 c.ns.nic.mls.		172800	IN	AAAA	2a0e:dbc0::101
-d.ns.nic.mls.		172800	IN	A	185.159.199.8
 d.ns.nic.mls.		172800	IN	AAAA	2620:10a:80ac::8
+d.ns.nic.mls.		172800	IN	A	185.159.199.8
 mm.			172800	IN	NS	a.nic.net.mm.
 mm.			172800	IN	NS	b.nic.net.mm.
 mm.			172800	IN	NS	c.nic.net.mm.
@@ -11272,13 +11272,13 @@ v2n0.nic.moda.		172800	IN	A	65.22.23.28
 v2n0.nic.moda.		172800	IN	AAAA	2a01:8840:19::28
 v2n1.nic.moda.		172800	IN	A	161.232.11.28
 v2n1.nic.moda.		172800	IN	AAAA	2a01:8840:f5::28
+moe.			86400	IN	DS	32761 8 2 EA6DE3F9A962AB77BB96DAF62BEC88D0F580FC31799EC36FF7DA697D E8535AF6
 moe.			172800	IN	NS	a.nic.moe.
 moe.			172800	IN	NS	b.nic.moe.
 moe.			172800	IN	NS	c.nic.moe.
 moe.			172800	IN	NS	ns1.dns.nic.moe.
 moe.			172800	IN	NS	ns2.dns.nic.moe.
 moe.			172800	IN	NS	ns3.dns.nic.moe.
-moe.			86400	IN	DS	32761 8 2 EA6DE3F9A962AB77BB96DAF62BEC88D0F580FC31799EC36FF7DA697D E8535AF6
 a.nic.moe.		172800	IN	A	37.209.192.10
 a.nic.moe.		172800	IN	AAAA	2001:dcd:1::10
 b.nic.moe.		172800	IN	A	37.209.194.10
@@ -11359,8 +11359,8 @@ v0n0.nic.money.		172800	IN	A	65.22.28.13
 v0n0.nic.money.		172800	IN	AAAA	2a01:8840:1e::13
 v0n1.nic.money.		172800	IN	A	65.22.29.13
 v0n1.nic.money.		172800	IN	AAAA	2a01:8840:1f::13
-v0n2.nic.money.		172800	IN	A	65.22.30.13
 v0n2.nic.money.		172800	IN	AAAA	2a01:8840:20::13
+v0n2.nic.money.		172800	IN	A	65.22.30.13
 v0n3.nic.money.		172800	IN	A	161.232.14.13
 v0n3.nic.money.		172800	IN	AAAA	2a01:8840:f8::13
 v2n0.nic.money.		172800	IN	A	65.22.31.13
@@ -11442,8 +11442,8 @@ motorcycles.		172800	IN	NS	c.nic.motorcycles.
 motorcycles.		172800	IN	NS	d.nic.motorcycles.
 motorcycles.		86400	IN	DS	4906 8 2 B200A2BE6FCDBE18E128FCBF7F0E60F646B58F1D6C8842A9243C17AA E03E74DB
 motorcycles.		86400	IN	DS	34942 8 2 5A0F6D031F2EABCBC8C3501BE933FA32DEF649AB1172B5C8C51C9BE6 F38D6C91
-a.nic.motorcycles.	172800	IN	A	194.169.218.135
 a.nic.motorcycles.	172800	IN	AAAA	2001:67c:13cc::1:135
+a.nic.motorcycles.	172800	IN	A	194.169.218.135
 b.nic.motorcycles.	172800	IN	A	185.24.64.135
 b.nic.motorcycles.	172800	IN	AAAA	2a04:2b00:13cc::1:135
 c.nic.motorcycles.	172800	IN	A	212.18.248.135
@@ -11596,11 +11596,11 @@ music.			172800	IN	NS	ns01.trs-dns.net.
 music.			172800	IN	NS	ns10.trs-dns.org.
 music.			172800	IN	NS	ns10.trs-dns.info.
 music.			86400	IN	DS	14632 13 2 68F411322E670C84337B2182422AF6E8F95C367C24E79CD4326B2276 F52F4603
-mv.			172800	IN	NS	ns.mv.
 mv.			172800	IN	NS	ns.dhivehinet.net.mv.
 mv.			172800	IN	NS	ns2.dhivehinet.net.mv.
-mv.			172800	IN	NS	boli.ns.mv.
 mv.			172800	IN	NS	mv-ns.anycast.pch.net.
+mv.			172800	IN	NS	ns.mv.
+mv.			172800	IN	NS	boli.ns.mv.
 mv.			172800	IN	NS	sangu.ns.mv.
 ns.dhivehinet.net.mv.	172800	IN	A	202.1.192.196
 ns2.dhivehinet.net.mv.	172800	IN	A	202.1.201.201
@@ -11691,13 +11691,13 @@ name.			172800	IN	NS	ac2.nstld.com.
 name.			172800	IN	NS	ac3.nstld.com.
 name.			172800	IN	NS	ac4.nstld.com.
 name.			86400	IN	DS	52563 8 2 4E2671F0DBC3927D842053044C6A0CBF8B21E1E657DE8BBA99A48350 31A85A41
+navy.			86400	IN	DS	24535 8 2 6F05F1CC418BDC0C32058586CD7DE8CF28EC70AA9C978E2613389226 053C53BF
 navy.			172800	IN	NS	v0n0.nic.navy.
 navy.			172800	IN	NS	v0n1.nic.navy.
 navy.			172800	IN	NS	v0n2.nic.navy.
 navy.			172800	IN	NS	v0n3.nic.navy.
 navy.			172800	IN	NS	v2n0.nic.navy.
 navy.			172800	IN	NS	v2n1.nic.navy.
-navy.			86400	IN	DS	24535 8 2 6F05F1CC418BDC0C32058586CD7DE8CF28EC70AA9C978E2613389226 053C53BF
 v0n0.nic.navy.		172800	IN	A	65.22.28.34
 v0n0.nic.navy.		172800	IN	AAAA	2a01:8840:1e::34
 v0n1.nic.navy.		172800	IN	A	65.22.29.34
@@ -11777,8 +11777,8 @@ ns-bi.afrinic.net.	172800	IN	A	196.216.168.23
 ns-bi.afrinic.net.	172800	IN	AAAA	2001:43f8:120::23
 ns-bj.afrinic.net.	172800	IN	A	196.216.168.33
 ns-bj.afrinic.net.	172800	IN	AAAA	2001:43f8:120::33
-ns-bw.afrinic.net.	172800	IN	A	196.216.168.72
 ns-bw.afrinic.net.	172800	IN	AAAA	2001:43f8:120::72
+ns-bw.afrinic.net.	172800	IN	A	196.216.168.72
 ns-ci.afrinic.net.	172800	IN	A	196.216.168.30
 ns-ci.afrinic.net.	172800	IN	AAAA	2001:43f8:120::30
 ns-cm.afrinic.net.	172800	IN	A	196.216.168.67
@@ -12753,13 +12753,13 @@ y.nic.one.		172800	IN	A	156.154.173.82
 y.nic.one.		172800	IN	AAAA	2610:a1:1075::1:82
 z.nic.one.		172800	IN	A	156.154.174.82
 z.nic.one.		172800	IN	AAAA	2610:a1:1076::1:82
+ong.			86400	IN	DS	45685 8 2 535CBA6CFB082FFCCE6584C2958DCBDF706A21DE784096A2738B3ACD 8D643032
 ong.			172800	IN	NS	a0.nic.ong.
 ong.			172800	IN	NS	a2.nic.ong.
 ong.			172800	IN	NS	b0.nic.ong.
 ong.			172800	IN	NS	b2.nic.ong.
 ong.			172800	IN	NS	c0.nic.ong.
 ong.			172800	IN	NS	d0.nic.ong.
-ong.			86400	IN	DS	45685 8 2 535CBA6CFB082FFCCE6584C2958DCBDF706A21DE784096A2738B3ACD 8D643032
 a0.nic.ong.		172800	IN	A	199.19.56.1
 a0.nic.ong.		172800	IN	AAAA	2001:500:e::1
 a2.nic.ong.		172800	IN	A	199.249.112.1
@@ -13176,11 +13176,11 @@ gransy2.nic.pg.		172800	IN	A	185.38.108.108
 uot.nic.pg.		172800	IN	A	202.1.32.125
 dns.pch.pg.		172800	IN	A	204.61.216.152
 dns.pch.pg.		172800	IN	AAAA	2001:500:14:6152:ad::1
+ph.			86400	IN	DS	29122 13 2 0ED5C93074522F903DBB7FBAD2866CBE7CB67F15F0E5B54013340B57 C1BCD509
 ph.			172800	IN	NS	1.ns.ph.
 ph.			172800	IN	NS	ph.communitydns.net.
 ph.			172800	IN	NS	ns2.cuhk.edu.hk.
 ph.			172800	IN	NS	ns4.apnic.net.
-ph.			86400	IN	DS	29122 13 2 0ED5C93074522F903DBB7FBAD2866CBE7CB67F15F0E5B54013340B57 C1BCD509
 1.ns.ph.		172800	IN	A	206.51.255.1
 1.ns.ph.		172800	IN	AAAA	2620:171:805:ad2:7068::1
 pharmacy.		172800	IN	NS	dns1.nic.pharmacy.
@@ -13257,13 +13257,13 @@ y.nic.photo.		172800	IN	A	156.154.173.82
 y.nic.photo.		172800	IN	AAAA	2610:a1:1075::1:82
 z.nic.photo.		172800	IN	A	156.154.174.82
 z.nic.photo.		172800	IN	AAAA	2610:a1:1076::1:82
+photography.		86400	IN	DS	30361 8 2 11AB70B24654E6225068852309A763D43AF4958B7C670407842C40F6 55BEE3AA
 photography.		172800	IN	NS	v0n0.nic.photography.
 photography.		172800	IN	NS	v0n1.nic.photography.
 photography.		172800	IN	NS	v0n2.nic.photography.
 photography.		172800	IN	NS	v0n3.nic.photography.
 photography.		172800	IN	NS	v2n0.nic.photography.
 photography.		172800	IN	NS	v2n1.nic.photography.
-photography.		86400	IN	DS	30361 8 2 11AB70B24654E6225068852309A763D43AF4958B7C670407842C40F6 55BEE3AA
 v0n0.nic.photography.	172800	IN	A	65.22.24.3
 v0n0.nic.photography.	172800	IN	AAAA	2a01:8840:1a::3
 v0n1.nic.photography.	172800	IN	A	65.22.25.3
@@ -13430,6 +13430,7 @@ b2.nic.pink.		172800	IN	A	65.22.31.21
 b2.nic.pink.		172800	IN	AAAA	2a01:8840:21::21
 c0.nic.pink.		172800	IN	A	65.22.30.17
 c0.nic.pink.		172800	IN	AAAA	2a01:8840:20::17
+pioneer.		86400	IN	DS	52502 8 2 4C7837526065FAD0933B836EFBF1694B16E9C38115A1AD0317BCC4BA 599FB367
 pioneer.		172800	IN	NS	dns1.nic.pioneer.
 pioneer.		172800	IN	NS	dns2.nic.pioneer.
 pioneer.		172800	IN	NS	dns3.nic.pioneer.
@@ -13438,7 +13439,6 @@ pioneer.		172800	IN	NS	dnsa.nic.pioneer.
 pioneer.		172800	IN	NS	dnsb.nic.pioneer.
 pioneer.		172800	IN	NS	dnsc.nic.pioneer.
 pioneer.		172800	IN	NS	dnsd.nic.pioneer.
-pioneer.		86400	IN	DS	52502 8 2 4C7837526065FAD0933B836EFBF1694B16E9C38115A1AD0317BCC4BA 599FB367
 dns1.nic.pioneer.	172800	IN	A	213.248.219.126
 dns1.nic.pioneer.	172800	IN	AAAA	2a01:618:403::126
 dns2.nic.pioneer.	172800	IN	A	103.49.83.126
@@ -13602,11 +13602,11 @@ dnsc.nic.pn.		172800	IN	A	156.154.102.3
 dnsc.nic.pn.		172800	IN	AAAA	2610:a1:1009::3
 dnsd.nic.pn.		172800	IN	A	156.154.103.3
 dnsd.nic.pn.		172800	IN	AAAA	2610:a1:1010::3
+pnc.			86400	IN	DS	40264 8 2 137C7B7B6BE3D79FF1C7F5DDB9525CD8BF14B821DCEC08FF5A3A7B12 8E58660B
 pnc.			172800	IN	NS	a0.nic.pnc.
 pnc.			172800	IN	NS	a2.nic.pnc.
 pnc.			172800	IN	NS	b0.nic.pnc.
 pnc.			172800	IN	NS	c0.nic.pnc.
-pnc.			86400	IN	DS	40264 8 2 137C7B7B6BE3D79FF1C7F5DDB9525CD8BF14B821DCEC08FF5A3A7B12 8E58660B
 a0.nic.pnc.		172800	IN	A	65.22.64.25
 a0.nic.pnc.		172800	IN	AAAA	2a01:8840:3e::25
 a2.nic.pnc.		172800	IN	A	65.22.67.25
@@ -13938,8 +13938,8 @@ gw01.dns.pt.		172800	IN	A	185.39.208.19
 gw01.dns.pt.		172800	IN	AAAA	2a04:6d80::19
 gw03.dns.pt.		172800	IN	A	204.61.216.114
 gw03.dns.pt.		172800	IN	AAAA	2001:500:14:6114:ad::1
-h.dns.pt.		172800	IN	A	194.146.106.138
 h.dns.pt.		172800	IN	AAAA	2001:67c:1010:35::53
+h.dns.pt.		172800	IN	A	194.146.106.138
 pub.			172800	IN	NS	v0n0.nic.pub.
 pub.			172800	IN	NS	v0n1.nic.pub.
 pub.			172800	IN	NS	v0n2.nic.pub.
@@ -14024,12 +14024,12 @@ h.registry.qa.		172800	IN	A	178.23.22.60
 h.registry.qa.		172800	IN	AAAA	2a0c:a640:1:22::60
 i.registry.qa.		172800	IN	A	204.61.216.62
 i.registry.qa.		172800	IN	AAAA	2001:500:14:6062:ad::1
+qpon.			86400	IN	DS	2327 8 2 3862EBE8922407508C2915D29ADA122BFDC2385E90E14F0B98145665 D794E347
+qpon.			86400	IN	DS	16832 8 2 640F8EC05B04BBB53BD37B2EAD4360A4FB63E8FC4084D6E5D5EE78FA CD4F47A3
 qpon.			172800	IN	NS	a.nic.qpon.
 qpon.			172800	IN	NS	b.nic.qpon.
 qpon.			172800	IN	NS	c.nic.qpon.
 qpon.			172800	IN	NS	d.nic.qpon.
-qpon.			86400	IN	DS	2327 8 2 3862EBE8922407508C2915D29ADA122BFDC2385E90E14F0B98145665 D794E347
-qpon.			86400	IN	DS	16832 8 2 640F8EC05B04BBB53BD37B2EAD4360A4FB63E8FC4084D6E5D5EE78FA CD4F47A3
 a.nic.qpon.		172800	IN	A	194.169.218.128
 a.nic.qpon.		172800	IN	AAAA	2001:67c:13cc::1:128
 b.nic.qpon.		172800	IN	A	185.24.64.128
@@ -14191,8 +14191,8 @@ red.			172800	IN	NS	c0.nic.red.
 red.			86400	IN	DS	20191 8 2 A838978F76DAB8C9A0057B3FDDDBD9883E760764E5AE1CEA04F0961D 61A4BB28
 a0.nic.red.		172800	IN	A	65.22.36.25
 a0.nic.red.		172800	IN	AAAA	2a01:8840:26::25
-a2.nic.red.		172800	IN	A	65.22.39.25
 a2.nic.red.		172800	IN	AAAA	2a01:8840:29::25
+a2.nic.red.		172800	IN	A	65.22.39.25
 b0.nic.red.		172800	IN	A	65.22.37.25
 b0.nic.red.		172800	IN	AAAA	2a01:8840:27::25
 c0.nic.red.		172800	IN	A	65.22.38.25
@@ -14277,8 +14277,8 @@ a.nic.reit.		172800	IN	A	194.169.218.38
 a.nic.reit.		172800	IN	AAAA	2001:67c:13cc::1:38
 b.nic.reit.		172800	IN	A	185.24.64.38
 b.nic.reit.		172800	IN	AAAA	2a04:2b00:13cc::1:38
-c.nic.reit.		172800	IN	A	212.18.248.38
 c.nic.reit.		172800	IN	AAAA	2a04:2b00:13ee::38
+c.nic.reit.		172800	IN	A	212.18.248.38
 d.nic.reit.		172800	IN	A	212.18.249.38
 d.nic.reit.		172800	IN	AAAA	2a04:2b00:13ff::38
 reliance.		172800	IN	NS	a0.nic.reliance.
@@ -14526,8 +14526,8 @@ rip.			172800	IN	NS	v0n3.nic.rip.
 rip.			172800	IN	NS	v2n0.nic.rip.
 rip.			172800	IN	NS	v2n1.nic.rip.
 rip.			86400	IN	DS	64594 8 2 E5771475FCAB4C6DF4608BE0EDE2EFD5CFBCFA1405CA0B121C57557B 959A40BD
-v0n0.nic.rip.		172800	IN	A	65.22.32.22
 v0n0.nic.rip.		172800	IN	AAAA	2a01:8840:22::22
+v0n0.nic.rip.		172800	IN	A	65.22.32.22
 v0n1.nic.rip.		172800	IN	A	65.22.33.22
 v0n1.nic.rip.		172800	IN	AAAA	2a01:8840:23::22
 v0n2.nic.rip.		172800	IN	A	65.22.34.22
@@ -14697,13 +14697,13 @@ c.nic.ruhr.		172800	IN	A	212.18.248.155
 c.nic.ruhr.		172800	IN	AAAA	2a04:2b00:13ee::155
 d.nic.ruhr.		172800	IN	A	212.18.249.155
 d.nic.ruhr.		172800	IN	AAAA	2a04:2b00:13ff::155
+run.			86400	IN	DS	37315 8 2 FB85B407411A748F93E2393FDC4123C2FD6F15D2B8841091D83DFF13 64726A37
 run.			172800	IN	NS	v0n0.nic.run.
 run.			172800	IN	NS	v0n1.nic.run.
 run.			172800	IN	NS	v0n2.nic.run.
 run.			172800	IN	NS	v0n3.nic.run.
 run.			172800	IN	NS	v2n0.nic.run.
 run.			172800	IN	NS	v2n1.nic.run.
-run.			86400	IN	DS	37315 8 2 FB85B407411A748F93E2393FDC4123C2FD6F15D2B8841091D83DFF13 64726A37
 v0n0.nic.run.		172800	IN	A	65.22.32.40
 v0n0.nic.run.		172800	IN	AAAA	2a01:8840:22::40
 v0n1.nic.run.		172800	IN	A	65.22.33.40
@@ -14784,8 +14784,8 @@ m2.dns.sa.		172800	IN	A	86.51.28.37
 m2.dns.sa.		172800	IN	AAAA	2a02:ce0:1:91::5
 n1.dns.sa.		172800	IN	A	194.146.106.102
 n1.dns.sa.		172800	IN	AAAA	2001:67c:1010:26::53
-p1.dns.sa.		172800	IN	A	204.61.216.41
 p1.dns.sa.		172800	IN	AAAA	2001:500:14:6041:ad::1
+p1.dns.sa.		172800	IN	A	204.61.216.41
 s1.dns.sa.		172800	IN	A	37.107.223.170
 s1.dns.sa.		172800	IN	AAAA	2001:16a0:1:3002::2
 s2.dns.sa.		172800	IN	A	37.107.255.170
@@ -14870,8 +14870,8 @@ sale.			172800	IN	NS	v0n3.nic.sale.
 sale.			172800	IN	NS	v2n0.nic.sale.
 sale.			172800	IN	NS	v2n1.nic.sale.
 sale.			86400	IN	DS	58006 8 2 3AAFEA8A5F3796FF0E2A4754C784AA2DD72F34853AFCDB1DBD7571C7 673C88CF
-v0n0.nic.sale.		172800	IN	A	65.22.20.48
 v0n0.nic.sale.		172800	IN	AAAA	2a01:8840:16::48
+v0n0.nic.sale.		172800	IN	A	65.22.20.48
 v0n1.nic.sale.		172800	IN	A	65.22.21.48
 v0n1.nic.sale.		172800	IN	AAAA	2a01:8840:17::48
 v0n2.nic.sale.		172800	IN	A	65.22.22.48
@@ -15042,8 +15042,8 @@ dns3.nic.save.		172800	IN	A	213.248.222.79
 dns3.nic.save.		172800	IN	AAAA	2a01:618:406::79
 dns4.nic.save.		172800	IN	A	43.230.50.79
 dns4.nic.save.		172800	IN	AAAA	2401:fd80:406::79
-dnsa.nic.save.		172800	IN	A	156.154.100.3
 dnsa.nic.save.		172800	IN	AAAA	2001:502:ad09::3
+dnsa.nic.save.		172800	IN	A	156.154.100.3
 dnsb.nic.save.		172800	IN	A	156.154.101.3
 dnsb.nic.save.		172800	IN	AAAA	2001:502:2eda::3
 dnsc.nic.save.		172800	IN	A	156.154.102.3
@@ -15716,8 +15716,8 @@ v0n3.nic.singles.	172800	IN	A	161.232.16.57
 v0n3.nic.singles.	172800	IN	AAAA	2a01:8840:fa::57
 v2n0.nic.singles.	172800	IN	A	65.22.35.57
 v2n0.nic.singles.	172800	IN	AAAA	2a01:8840:25::57
-v2n1.nic.singles.	172800	IN	A	161.232.17.57
 v2n1.nic.singles.	172800	IN	AAAA	2a01:8840:fb::57
+v2n1.nic.singles.	172800	IN	A	161.232.17.57
 site.			172800	IN	NS	a.nic.site.
 site.			172800	IN	NS	b.nic.site.
 site.			172800	IN	NS	e.nic.site.
@@ -15958,6 +15958,7 @@ v2n0.nic.software.	172800	IN	A	65.22.35.10
 v2n0.nic.software.	172800	IN	AAAA	2a01:8840:25::10
 v2n1.nic.software.	172800	IN	A	161.232.17.10
 v2n1.nic.software.	172800	IN	AAAA	2a01:8840:fb::10
+sohu.			86400	IN	DS	61396 8 2 44F80A22B60D8C7A4E02D5C1B57AF36DA11D0CEFE4320E588E20DCD4 B2A80F09
 sohu.			172800	IN	NS	a.zdnscloud.cn.
 sohu.			172800	IN	NS	b.zdnscloud.cn.
 sohu.			172800	IN	NS	c.zdnscloud.com.
@@ -15966,7 +15967,6 @@ sohu.			172800	IN	NS	f.zdnscloud.cn.
 sohu.			172800	IN	NS	g.zdnscloud.com.
 sohu.			172800	IN	NS	i.zdnscloud.cn.
 sohu.			172800	IN	NS	j.zdnscloud.com.
-sohu.			86400	IN	DS	61396 8 2 44F80A22B60D8C7A4E02D5C1B57AF36DA11D0CEFE4320E588E20DCD4 B2A80F09
 solar.			172800	IN	NS	v0n0.nic.solar.
 solar.			172800	IN	NS	v0n1.nic.solar.
 solar.			172800	IN	NS	v0n2.nic.solar.
@@ -16126,11 +16126,11 @@ southeast-2.dns-au.st.	172800	IN	A	52.63.82.137
 southeast-2.dns-au.st.	172800	IN	AAAA	2406:da1c:306:4700:d0cf:a4f8:f1c7:249e
 west-2.dns-us.st.	172800	IN	A	34.218.33.231
 west-2.dns-us.st.	172800	IN	AAAA	2600:1f14:15:cb00:c08f:baeb:bf79:c730
+stada.			86400	IN	DS	10585 8 2 0BDB59EF7DB2DBDD103CF1CDA4ECBDDD6BEFC6F4D074EF177311FC33 58C14941
 stada.			172800	IN	NS	a0.nic.stada.
 stada.			172800	IN	NS	a2.nic.stada.
 stada.			172800	IN	NS	b0.nic.stada.
 stada.			172800	IN	NS	c0.nic.stada.
-stada.			86400	IN	DS	10585 8 2 0BDB59EF7DB2DBDD103CF1CDA4ECBDDD6BEFC6F4D074EF177311FC33 58C14941
 a0.nic.stada.		172800	IN	A	65.22.156.25
 a0.nic.stada.		172800	IN	AAAA	2a01:8840:9a::25
 a2.nic.stada.		172800	IN	A	65.22.159.25
@@ -16209,8 +16209,8 @@ stc.			172800	IN	NS	c.nic.stc.
 stc.			172800	IN	NS	d.nic.stc.
 stc.			86400	IN	DS	18386 8 2 CD56934775D3C7CE4C8A4050FC370FA90545B1D2BA312C8299EE2E38 AFFFF7A5
 stc.			86400	IN	DS	42226 8 2 79A9D1A91D2DD8F3BCA16221E6FF11E7E5E852E63D0C3756F6E73F94 296B12AB
-a.nic.stc.		172800	IN	A	194.169.218.29
 a.nic.stc.		172800	IN	AAAA	2001:67c:13cc::1:29
+a.nic.stc.		172800	IN	A	194.169.218.29
 b.nic.stc.		172800	IN	A	185.24.64.29
 b.nic.stc.		172800	IN	AAAA	2a04:2b00:13cc::1:29
 c.nic.stc.		172800	IN	A	212.18.248.29
@@ -16290,13 +16290,13 @@ ns2.dns.nic.stream.	172800	IN	A	156.154.170.50
 ns2.dns.nic.stream.	172800	IN	AAAA	2610:a1:1072::1:32
 ns3.dns.nic.stream.	172800	IN	A	156.154.171.50
 ns3.dns.nic.stream.	172800	IN	AAAA	2610:a1:1073::1:32
+studio.			86400	IN	DS	1354 8 2 D4289B105C9CB81D1EA631FE723A7DD3E9A52FB649B4A0A40C4890A9 FAA62846
 studio.			172800	IN	NS	v0n0.nic.studio.
 studio.			172800	IN	NS	v0n1.nic.studio.
 studio.			172800	IN	NS	v0n2.nic.studio.
 studio.			172800	IN	NS	v0n3.nic.studio.
 studio.			172800	IN	NS	v2n0.nic.studio.
 studio.			172800	IN	NS	v2n1.nic.studio.
-studio.			86400	IN	DS	1354 8 2 D4289B105C9CB81D1EA631FE723A7DD3E9A52FB649B4A0A40C4890A9 FAA62846
 v0n0.nic.studio.	172800	IN	A	65.22.28.3
 v0n0.nic.studio.	172800	IN	AAAA	2a01:8840:1e::3
 v0n1.nic.studio.	172800	IN	A	65.22.29.3
@@ -16467,11 +16467,11 @@ v2n0.nic.surgery.	172800	IN	A	65.22.27.31
 v2n0.nic.surgery.	172800	IN	AAAA	2a01:8840:1d::31
 v2n1.nic.surgery.	172800	IN	A	161.232.13.31
 v2n1.nic.surgery.	172800	IN	AAAA	2a01:8840:f7::31
+suzuki.			86400	IN	DS	33941 8 2 DC04EAAE9D4E306EEC2A2D1EBD1F146B8E555FF28E0924EE22E36555 AC44C386
 suzuki.			172800	IN	NS	a.gmoregistry.net.
 suzuki.			172800	IN	NS	b.gmoregistry.net.
 suzuki.			172800	IN	NS	k.gmoregistry.net.
 suzuki.			172800	IN	NS	l.gmoregistry.net.
-suzuki.			86400	IN	DS	33941 8 2 DC04EAAE9D4E306EEC2A2D1EBD1F146B8E555FF28E0924EE22E36555 AC44C386
 sv.			172800	IN	NS	a.lactld.org.
 sv.			172800	IN	NS	ns.dns.br.
 sv.			172800	IN	NS	sir.red.sv.
@@ -16549,8 +16549,8 @@ c.nic.sydney.		172800	IN	A	37.209.196.10
 c.nic.sydney.		172800	IN	AAAA	2001:dcd:3::10
 x.nic.sydney.		172800	IN	A	156.154.172.82
 x.nic.sydney.		172800	IN	AAAA	2610:a1:1074::1:82
-y.nic.sydney.		172800	IN	A	156.154.173.82
 y.nic.sydney.		172800	IN	AAAA	2610:a1:1075::1:82
+y.nic.sydney.		172800	IN	A	156.154.173.82
 z.nic.sydney.		172800	IN	A	156.154.174.82
 z.nic.sydney.		172800	IN	AAAA	2610:a1:1076::1:82
 systems.		172800	IN	NS	v0n0.nic.systems.
@@ -16804,13 +16804,13 @@ ns2.dns.nic.tdk.	172800	IN	A	156.154.145.159
 ns2.dns.nic.tdk.	172800	IN	AAAA	2610:a1:1072::9f
 ns3.dns.nic.tdk.	172800	IN	A	156.154.159.159
 ns3.dns.nic.tdk.	172800	IN	AAAA	2610:a1:1073::9f
+team.			86400	IN	DS	38380 8 2 98207980337ABE3132EB70514E4F2117A2CBC9D83ACD2E89B18F9368 A0456EA9
 team.			172800	IN	NS	v0n0.nic.team.
 team.			172800	IN	NS	v0n1.nic.team.
 team.			172800	IN	NS	v0n2.nic.team.
 team.			172800	IN	NS	v0n3.nic.team.
 team.			172800	IN	NS	v2n0.nic.team.
 team.			172800	IN	NS	v2n1.nic.team.
-team.			86400	IN	DS	38380 8 2 98207980337ABE3132EB70514E4F2117A2CBC9D83ACD2E89B18F9368 A0456EA9
 v0n0.nic.team.		172800	IN	A	65.22.32.37
 v0n0.nic.team.		172800	IN	AAAA	2a01:8840:22::37
 v0n1.nic.team.		172800	IN	A	65.22.33.37
@@ -16974,8 +16974,8 @@ v0n0.nic.theater.	172800	IN	A	65.22.20.64
 v0n0.nic.theater.	172800	IN	AAAA	2a01:8840:16::64
 v0n1.nic.theater.	172800	IN	A	65.22.21.64
 v0n1.nic.theater.	172800	IN	AAAA	2a01:8840:17::64
-v0n2.nic.theater.	172800	IN	A	65.22.22.64
 v0n2.nic.theater.	172800	IN	AAAA	2a01:8840:18::64
+v0n2.nic.theater.	172800	IN	A	65.22.22.64
 v0n3.nic.theater.	172800	IN	A	161.232.10.64
 v0n3.nic.theater.	172800	IN	AAAA	2a01:8840:f4::64
 v2n0.nic.theater.	172800	IN	A	65.22.23.64
@@ -17145,13 +17145,13 @@ c.ns.tk.		172800	IN	A	194.0.40.1
 c.ns.tk.		172800	IN	AAAA	2001:678:58::1
 d.ns.tk.		172800	IN	A	194.0.41.1
 d.ns.tk.		172800	IN	AAAA	2001:678:5c::1
+tkmaxx.			86400	IN	DS	8737 8 2 96CAE3DD0D803DDCD31CEDE1B63D600D645CA9EAF67E39660E00D521 CB16FE8A
 tkmaxx.			172800	IN	NS	a.nic.tkmaxx.
 tkmaxx.			172800	IN	NS	b.nic.tkmaxx.
 tkmaxx.			172800	IN	NS	c.nic.tkmaxx.
 tkmaxx.			172800	IN	NS	ns1.dns.nic.tkmaxx.
 tkmaxx.			172800	IN	NS	ns2.dns.nic.tkmaxx.
 tkmaxx.			172800	IN	NS	ns3.dns.nic.tkmaxx.
-tkmaxx.			86400	IN	DS	8737 8 2 96CAE3DD0D803DDCD31CEDE1B63D600D645CA9EAF67E39660E00D521 CB16FE8A
 a.nic.tkmaxx.		172800	IN	A	37.209.192.9
 a.nic.tkmaxx.		172800	IN	AAAA	2001:dcd:1::9
 b.nic.tkmaxx.		172800	IN	A	37.209.194.9
@@ -17305,13 +17305,13 @@ v2n0.nic.tours.		172800	IN	A	65.22.27.47
 v2n0.nic.tours.		172800	IN	AAAA	2a01:8840:1d::47
 v2n1.nic.tours.		172800	IN	A	161.232.13.47
 v2n1.nic.tours.		172800	IN	AAAA	2a01:8840:f7::47
+town.			86400	IN	DS	63256 8 2 515451761441C5C476F32EE4D28AE24D5179521FB505C318EF721E5F D6165C16
 town.			172800	IN	NS	v0n0.nic.town.
 town.			172800	IN	NS	v0n1.nic.town.
 town.			172800	IN	NS	v0n2.nic.town.
 town.			172800	IN	NS	v0n3.nic.town.
 town.			172800	IN	NS	v2n0.nic.town.
 town.			172800	IN	NS	v2n1.nic.town.
-town.			86400	IN	DS	63256 8 2 515451761441C5C476F32EE4D28AE24D5179521FB505C318EF721E5F D6165C16
 v0n0.nic.town.		172800	IN	A	65.22.28.55
 v0n0.nic.town.		172800	IN	AAAA	2a01:8840:1e::55
 v0n1.nic.town.		172800	IN	A	65.22.29.55
@@ -17472,11 +17472,11 @@ trust.			172800	IN	NS	ns01.trs-dns.net.
 trust.			172800	IN	NS	ns10.trs-dns.org.
 trust.			172800	IN	NS	ns10.trs-dns.info.
 trust.			86400	IN	DS	33872 13 2 D324A81281464251E04686F4E75D2978B119496FE596012A89647FF6 AF0EEFC3
+trv.			86400	IN	DS	48547 8 2 F525871EE63FFED32856BA0C67F5115D5B011A437B67250E357DF2BD CF1EA31C
 trv.			172800	IN	NS	a0.nic.trv.
 trv.			172800	IN	NS	a2.nic.trv.
 trv.			172800	IN	NS	b0.nic.trv.
 trv.			172800	IN	NS	c0.nic.trv.
-trv.			86400	IN	DS	48547 8 2 F525871EE63FFED32856BA0C67F5115D5B011A437B67250E357DF2BD CF1EA31C
 a0.nic.trv.		172800	IN	A	65.22.200.25
 a0.nic.trv.		172800	IN	AAAA	2a01:8840:c2::25
 a2.nic.trv.		172800	IN	A	65.22.203.25
@@ -17643,10 +17643,10 @@ az.hostmaster.ua.	172800	IN	AAAA	2001:67c:258::13
 tier1.num.net.ua.	172800	IN	A	149.202.5.226
 dns.tci.net.ua.		172800	IN	A	91.231.86.238
 dns.tci.net.ua.		172800	IN	AAAA	2a02:128:2:52ae:fdee:d892:347d:d892
-bg.ns.ua.		172800	IN	A	185.136.96.185
-bg.ns.ua.		172800	IN	A	185.136.97.185
 bg.ns.ua.		172800	IN	AAAA	2a06:fb00:1::2:185
 bg.ns.ua.		172800	IN	AAAA	2a06:fb00:1::4:185
+bg.ns.ua.		172800	IN	A	185.136.96.185
+bg.ns.ua.		172800	IN	A	185.136.97.185
 cz.ns.ua.		172800	IN	A	185.43.134.15
 cz.ns.ua.		172800	IN	AAAA	2001:148f:fffd::15
 ho1.ns.ua.		172800	IN	A	195.47.253.1
@@ -17905,11 +17905,11 @@ v2n0.nic.vacations.	172800	IN	A	65.22.23.58
 v2n0.nic.vacations.	172800	IN	AAAA	2a01:8840:19::58
 v2n1.nic.vacations.	172800	IN	A	161.232.11.58
 v2n1.nic.vacations.	172800	IN	AAAA	2a01:8840:f5::58
+vana.			86400	IN	DS	54748 13 2 0B9756A259636EB994A12D49A21D3B6BE0AD2E5CCB3462478284F6B2 7A02290B
 vana.			172800	IN	NS	ns01.trs-dns.com.
 vana.			172800	IN	NS	ns01.trs-dns.net.
 vana.			172800	IN	NS	ns10.trs-dns.org.
 vana.			172800	IN	NS	ns10.trs-dns.info.
-vana.			86400	IN	DS	54748 13 2 0B9756A259636EB994A12D49A21D3B6BE0AD2E5CCB3462478284F6B2 7A02290B
 vanguard.		172800	IN	NS	a0.nic.vanguard.
 vanguard.		172800	IN	NS	a2.nic.vanguard.
 vanguard.		172800	IN	NS	b0.nic.vanguard.
@@ -18415,8 +18415,8 @@ wales.			172800	IN	NS	dnsd.nic.wales.
 wales.			86400	IN	DS	64480 8 2 5A296B3D4CDAAF2BB3B243EC31F31B283782BD5A930F84741AA3DD3C CDED6A6C
 dns1.nic.wales.		172800	IN	A	213.248.219.2
 dns1.nic.wales.		172800	IN	AAAA	2a01:618:403::2
-dns2.nic.wales.		172800	IN	A	103.49.83.2
 dns2.nic.wales.		172800	IN	AAAA	2401:fd80:403::2
+dns2.nic.wales.		172800	IN	A	103.49.83.2
 dns3.nic.wales.		172800	IN	A	213.248.223.2
 dns3.nic.wales.		172800	IN	AAAA	2a01:618:407::2
 dns4.nic.wales.		172800	IN	A	43.230.51.2
@@ -18502,13 +18502,13 @@ dnsc.nic.wanggou.	172800	IN	A	156.154.102.3
 dnsc.nic.wanggou.	172800	IN	AAAA	2610:a1:1009::3
 dnsd.nic.wanggou.	172800	IN	A	156.154.103.3
 dnsd.nic.wanggou.	172800	IN	AAAA	2610:a1:1010::3
+watch.			86400	IN	DS	54769 8 2 DF912E3DD3FD5D0961CCD55ABBCFB99E3CADBA09FF443E3F1A7BEBAE 400D57AD
 watch.			172800	IN	NS	v0n0.nic.watch.
 watch.			172800	IN	NS	v0n1.nic.watch.
 watch.			172800	IN	NS	v0n2.nic.watch.
 watch.			172800	IN	NS	v0n3.nic.watch.
 watch.			172800	IN	NS	v2n0.nic.watch.
 watch.			172800	IN	NS	v2n1.nic.watch.
-watch.			86400	IN	DS	54769 8 2 DF912E3DD3FD5D0961CCD55ABBCFB99E3CADBA09FF443E3F1A7BEBAE 400D57AD
 v0n0.nic.watch.		172800	IN	A	65.22.32.48
 v0n0.nic.watch.		172800	IN	AAAA	2a01:8840:22::48
 v0n1.nic.watch.		172800	IN	A	65.22.33.48
@@ -18839,13 +18839,13 @@ b0.nic.wolterskluwer.	172800	IN	A	65.22.205.25
 b0.nic.wolterskluwer.	172800	IN	AAAA	2a01:8840:c7::25
 c0.nic.wolterskluwer.	172800	IN	A	65.22.206.25
 c0.nic.wolterskluwer.	172800	IN	AAAA	2a01:8840:c8::25
+woodside.		86400	IN	DS	346 8 2 3C0F130C65367A18EB0943151D1678C687090B6ACAE1432D4CBE7585 AB6745CF
 woodside.		172800	IN	NS	a.nic.woodside.
 woodside.		172800	IN	NS	b.nic.woodside.
 woodside.		172800	IN	NS	c.nic.woodside.
 woodside.		172800	IN	NS	x.nic.woodside.
 woodside.		172800	IN	NS	y.nic.woodside.
 woodside.		172800	IN	NS	z.nic.woodside.
-woodside.		86400	IN	DS	346 8 2 3C0F130C65367A18EB0943151D1678C687090B6ACAE1432D4CBE7585 AB6745CF
 a.nic.woodside.		172800	IN	A	37.209.192.9
 a.nic.woodside.		172800	IN	AAAA	2001:dcd:1::9
 b.nic.woodside.		172800	IN	A	37.209.194.9
@@ -18928,8 +18928,8 @@ dns1.nic.wow.		172800	IN	A	213.248.218.87
 dns1.nic.wow.		172800	IN	AAAA	2a01:618:402::87
 dns2.nic.wow.		172800	IN	A	103.49.82.87
 dns2.nic.wow.		172800	IN	AAAA	2401:fd80:402::87
-dns3.nic.wow.		172800	IN	A	213.248.222.87
 dns3.nic.wow.		172800	IN	AAAA	2a01:618:406::87
+dns3.nic.wow.		172800	IN	A	213.248.222.87
 dns4.nic.wow.		172800	IN	A	43.230.50.87
 dns4.nic.wow.		172800	IN	AAAA	2401:fd80:406::87
 dnsa.nic.wow.		172800	IN	A	156.154.100.3
@@ -19017,8 +19017,8 @@ dnsb.nic.xbox.		172800	IN	A	156.154.101.3
 dnsb.nic.xbox.		172800	IN	AAAA	2001:502:2eda::3
 dnsc.nic.xbox.		172800	IN	A	156.154.102.3
 dnsc.nic.xbox.		172800	IN	AAAA	2610:a1:1009::3
-dnsd.nic.xbox.		172800	IN	A	156.154.103.3
 dnsd.nic.xbox.		172800	IN	AAAA	2610:a1:1010::3
+dnsd.nic.xbox.		172800	IN	A	156.154.103.3
 xerox.			172800	IN	NS	a.nic.xerox.
 xerox.			172800	IN	NS	b.nic.xerox.
 xerox.			172800	IN	NS	c.nic.xerox.
@@ -19093,6 +19093,7 @@ xn--2scrj9c.		172800	IN	NS	ns01.trs-dns.net.
 xn--2scrj9c.		172800	IN	NS	ns10.trs-dns.org.
 xn--2scrj9c.		172800	IN	NS	ns10.trs-dns.info.
 xn--2scrj9c.		86400	IN	DS	14201 13 2 F168C458AA9D214A129146D0FADBEB81273972061A2AB09F04E65F1B 8375B922
+xn--30rr7y.		86400	IN	DS	44210 8 2 CA8C1B37378E7EBA858C4FE9BAD7BD6748E70DA47639C3A0E31DB1F7 1F66F467
 xn--30rr7y.		172800	IN	NS	a.zdnscloud.cn.
 xn--30rr7y.		172800	IN	NS	b.zdnscloud.cn.
 xn--30rr7y.		172800	IN	NS	c.zdnscloud.com.
@@ -19101,7 +19102,6 @@ xn--30rr7y.		172800	IN	NS	f.zdnscloud.cn.
 xn--30rr7y.		172800	IN	NS	g.zdnscloud.com.
 xn--30rr7y.		172800	IN	NS	i.zdnscloud.cn.
 xn--30rr7y.		172800	IN	NS	j.zdnscloud.com.
-xn--30rr7y.		86400	IN	DS	44210 8 2 CA8C1B37378E7EBA858C4FE9BAD7BD6748E70DA47639C3A0E31DB1F7 1F66F467
 xn--3bst00m.		172800	IN	NS	a.zdnscloud.cn.
 xn--3bst00m.		172800	IN	NS	b.zdnscloud.cn.
 xn--3bst00m.		172800	IN	NS	c.zdnscloud.com.
@@ -19244,6 +19244,7 @@ b0.nic.xn--6frz82g.	172800	IN	A	65.22.25.9
 b0.nic.xn--6frz82g.	172800	IN	AAAA	2a01:8840:1b::9
 c0.nic.xn--6frz82g.	172800	IN	A	65.22.26.9
 c0.nic.xn--6frz82g.	172800	IN	AAAA	2a01:8840:1c::9
+xn--6qq986b3xl.		86400	IN	DS	54794 8 2 04DB2D2F9CAB81D80FD8F7062B4E2A42A99F9FDF172A90039C30E4A6 B9A844DF
 xn--6qq986b3xl.		172800	IN	NS	a.zdnscloud.cn.
 xn--6qq986b3xl.		172800	IN	NS	b.zdnscloud.cn.
 xn--6qq986b3xl.		172800	IN	NS	c.zdnscloud.com.
@@ -19252,7 +19253,6 @@ xn--6qq986b3xl.		172800	IN	NS	f.zdnscloud.cn.
 xn--6qq986b3xl.		172800	IN	NS	g.zdnscloud.com.
 xn--6qq986b3xl.		172800	IN	NS	i.zdnscloud.cn.
 xn--6qq986b3xl.		172800	IN	NS	j.zdnscloud.com.
-xn--6qq986b3xl.		86400	IN	DS	54794 8 2 04DB2D2F9CAB81D80FD8F7062B4E2A42A99F9FDF172A90039C30E4A6 B9A844DF
 xn--80adxhks.		172800	IN	NS	a.dns.flexireg.ru.
 xn--80adxhks.		172800	IN	NS	b.dns.flexireg.net.
 xn--80adxhks.		172800	IN	NS	c.dns.flexireg.org.
@@ -19479,8 +19479,8 @@ v0n2.nic.xn--czrs0t.	172800	IN	A	65.22.30.64
 v0n2.nic.xn--czrs0t.	172800	IN	AAAA	2a01:8840:20::64
 v0n3.nic.xn--czrs0t.	172800	IN	A	161.232.14.64
 v0n3.nic.xn--czrs0t.	172800	IN	AAAA	2a01:8840:f8::64
-v2n0.nic.xn--czrs0t.	172800	IN	A	65.22.31.64
 v2n0.nic.xn--czrs0t.	172800	IN	AAAA	2a01:8840:21::64
+v2n0.nic.xn--czrs0t.	172800	IN	A	65.22.31.64
 v2n1.nic.xn--czrs0t.	172800	IN	A	161.232.15.64
 v2n1.nic.xn--czrs0t.	172800	IN	AAAA	2a01:8840:f9::64
 xn--czru2d.		172800	IN	NS	a.zdnscloud.cn.
@@ -19632,8 +19632,8 @@ xn--fzys8d69uvgm.	172800	IN	NS	c0.nic.xn--fzys8d69uvgm.
 xn--fzys8d69uvgm.	86400	IN	DS	5302 8 2 1D8B69A4FCFC475FB7D9D7B5B1366B92C51826A503A530F2EA1C6D07 D58B9D2A
 a0.nic.xn--fzys8d69uvgm. 172800	IN	A	65.22.172.33
 a0.nic.xn--fzys8d69uvgm. 172800	IN	AAAA	2a01:8840:a6::33
-a2.nic.xn--fzys8d69uvgm. 172800	IN	A	65.22.175.33
 a2.nic.xn--fzys8d69uvgm. 172800	IN	AAAA	2a01:8840:a9::33
+a2.nic.xn--fzys8d69uvgm. 172800	IN	A	65.22.175.33
 b0.nic.xn--fzys8d69uvgm. 172800	IN	A	65.22.173.33
 b0.nic.xn--fzys8d69uvgm. 172800	IN	AAAA	2a01:8840:a7::33
 c0.nic.xn--fzys8d69uvgm. 172800	IN	A	65.22.174.33
@@ -19772,7 +19772,7 @@ xn--j6w193g.		172800	IN	NS	v.hkirc.net.hk.
 xn--j6w193g.		172800	IN	NS	x.hkirc.net.hk.
 xn--j6w193g.		172800	IN	NS	y.hkirc.net.hk.
 xn--j6w193g.		172800	IN	NS	z.hkirc.net.hk.
-xn--j6w193g.		86400	IN	DS	12577 8 2 BC488B29A1DEBD72D7EBA8D649B27BBCF7A299666E1A9BD210C3F6E8 FFCD735E
+xn--j6w193g.		86400	IN	DS	29905 8 2 1520D14524E15029B5B0F9A2CE10D1DEE15B90B873F615CAE51FA4E2 FE317EFD
 xn--jlq480n2rg.		172800	IN	NS	dns1.nic.xn--jlq480n2rg.
 xn--jlq480n2rg.		172800	IN	NS	dns2.nic.xn--jlq480n2rg.
 xn--jlq480n2rg.		172800	IN	NS	dns3.nic.xn--jlq480n2rg.
@@ -19790,8 +19790,8 @@ dns3.nic.xn--jlq480n2rg. 172800	IN	A	213.248.222.91
 dns3.nic.xn--jlq480n2rg. 172800	IN	AAAA	2a01:618:406::91
 dns4.nic.xn--jlq480n2rg. 172800	IN	A	43.230.50.91
 dns4.nic.xn--jlq480n2rg. 172800	IN	AAAA	2401:fd80:406::91
-dnsa.nic.xn--jlq480n2rg. 172800	IN	A	156.154.100.3
 dnsa.nic.xn--jlq480n2rg. 172800	IN	AAAA	2001:502:ad09::3
+dnsa.nic.xn--jlq480n2rg. 172800	IN	A	156.154.100.3
 dnsb.nic.xn--jlq480n2rg. 172800	IN	A	156.154.101.3
 dnsb.nic.xn--jlq480n2rg. 172800	IN	AAAA	2001:502:2eda::3
 dnsc.nic.xn--jlq480n2rg. 172800	IN	A	156.154.102.3
@@ -19868,13 +19868,13 @@ xn--mgb9awbf.		172800	IN	NS	cctld.beta.aridns.net.au.
 xn--mgb9awbf.		172800	IN	NS	cctld.alpha.aridns.net.au.
 xn--mgb9awbf.		172800	IN	NS	cctld.delta.aridns.net.au.
 xn--mgb9awbf.		172800	IN	NS	cctld.gamma.aridns.net.au.
+xn--mgba3a3ejt.		86400	IN	DS	11089 8 2 C3A28D5F3C622803433961C5B5769C4DF33E5C83ABE9D1C2DD78FF46 57FC8468
 xn--mgba3a3ejt.		172800	IN	NS	a.nic.xn--mgba3a3ejt.
 xn--mgba3a3ejt.		172800	IN	NS	b.nic.xn--mgba3a3ejt.
 xn--mgba3a3ejt.		172800	IN	NS	c.nic.xn--mgba3a3ejt.
 xn--mgba3a3ejt.		172800	IN	NS	ns4.dns.nic.xn--mgba3a3ejt.
 xn--mgba3a3ejt.		172800	IN	NS	ns5.dns.nic.xn--mgba3a3ejt.
 xn--mgba3a3ejt.		172800	IN	NS	ns6.dns.nic.xn--mgba3a3ejt.
-xn--mgba3a3ejt.		86400	IN	DS	11089 8 2 C3A28D5F3C622803433961C5B5769C4DF33E5C83ABE9D1C2DD78FF46 57FC8468
 a.nic.xn--mgba3a3ejt.	172800	IN	A	37.209.192.9
 a.nic.xn--mgba3a3ejt.	172800	IN	AAAA	2001:dcd:1::9
 b.nic.xn--mgba3a3ejt.	172800	IN	A	37.209.194.9
@@ -20320,13 +20320,13 @@ c.nic.xn--vermgensberatung-pwb.	172800 IN A	212.18.248.106
 c.nic.xn--vermgensberatung-pwb.	172800 IN AAAA	2a04:2b00:13ee::106
 d.nic.xn--vermgensberatung-pwb.	172800 IN A	212.18.249.106
 d.nic.xn--vermgensberatung-pwb.	172800 IN AAAA	2a04:2b00:13ff::106
+xn--vhquv.		86400	IN	DS	25099 8 2 97139BE679993F9BC92729C06A1CE43AE75083580338CF750F15FD2B 34737717
 xn--vhquv.		172800	IN	NS	v0n0.nic.xn--vhquv.
 xn--vhquv.		172800	IN	NS	v0n1.nic.xn--vhquv.
 xn--vhquv.		172800	IN	NS	v0n2.nic.xn--vhquv.
 xn--vhquv.		172800	IN	NS	v0n3.nic.xn--vhquv.
 xn--vhquv.		172800	IN	NS	v2n0.nic.xn--vhquv.
 xn--vhquv.		172800	IN	NS	v2n1.nic.xn--vhquv.
-xn--vhquv.		86400	IN	DS	25099 8 2 97139BE679993F9BC92729C06A1CE43AE75083580338CF750F15FD2B 34737717
 v0n0.nic.xn--vhquv.	172800	IN	A	65.22.28.30
 v0n0.nic.xn--vhquv.	172800	IN	AAAA	2a01:8840:1e::30
 v0n1.nic.xn--vhquv.	172800	IN	A	65.22.29.30
@@ -20405,13 +20405,13 @@ xn--xhq521b.		172800	IN	NS	td.ngtld.cn.
 xn--xhq521b.		172800	IN	NS	te.ngtld.cn.
 xn--xhq521b.		86400	IN	DS	2506 8 2 AAB3B1CBC1B41DA41348F9B7546B700CE2356D7627B9026FD616320F 18B08FE8
 xn--xhq521b.		86400	IN	DS	44374 8 2 E890827758A8661B0E69B452A6A41C1EFA24D67524848F2090819B8B B0F12E2F
+xn--xkc2al3hye2a.	86400	IN	DS	50119 13 2 7265BE9F2AD36094B61328002767713C929EE655A41E5ABA912287EC 0B8EF2E6
 xn--xkc2al3hye2a.	172800	IN	NS	h.nic.lk.
 xn--xkc2al3hye2a.	172800	IN	NS	m.nic.lk.
 xn--xkc2al3hye2a.	172800	IN	NS	p.nic.lk.
 xn--xkc2al3hye2a.	172800	IN	NS	t.nic.lk.
 xn--xkc2al3hye2a.	172800	IN	NS	y.nic.lk.
 xn--xkc2al3hye2a.	172800	IN	NS	ns1.ac.lk.
-xn--xkc2al3hye2a.	86400	IN	DS	50119 13 2 7265BE9F2AD36094B61328002767713C929EE655A41E5ABA912287EC 0B8EF2E6
 xn--xkc2dl3a5ee0h.	172800	IN	NS	ns01.trs-dns.com.
 xn--xkc2dl3a5ee0h.	172800	IN	NS	ns01.trs-dns.net.
 xn--xkc2dl3a5ee0h.	172800	IN	NS	ns10.trs-dns.org.
