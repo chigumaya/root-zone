@@ -15,7 +15,7 @@
 .			172800	IN	DNSKEY	256 3 8 AwEAAbNTVC2+pry4pc37pZI9Oj6b8FHxT3VGrvSPKLE1Tjyfe2kUZUtV X5xrv6AV4BVO+ygrYjGZMNgEnbLU4zknnlnhI2e0g6iTza1aZh0dRZXG H16C1NUNq1CxBkUhIYQhQDeIOtLacx+RmFTc+hSHJJ2MJ79IS00kA7eK i6mofQ7SPJmdJVjI+JAx791y0f5QaB+iHGANU53FwiYXNUQjfAzCrtOa SevGsx8SO8BTaXLAjFq5eewOtwScVwfVDhEXlvpE6e+mIncwhNKaMRD9 IPuHENqCNPI5MjxfAMVS6cEY8eEozIkv/vHc+0Auu3n+Fcx6F2Js4KPX aHEShAXugfU=
 .			172800	IN	DNSKEY	257 3 8 AwEAAaz/tAm8yTn4Mfeh5eyI96WSVexTBAvkMgJzkKTOiW1vkIbzxeF3 +/4RgWOq7HrxRixHlFlExOLAJr5emLvN7SWXgnLh4+B5xQlNVz8Og8kv ArMtNROxVQuCaSnIDdD5LKyWbRd2n9WGe2R8PzgCmr3EgVLrjyBxWezF 0jLHwVN8efS3rCj/EWgvIWgb9tarpVUDK/b58Da+sqqls3eNbuv7pr+e oZG+SrDK6nWeL3c6H5Apxz7LjVc1uTIdsIXxuOLYA4/ilBmSVIzuDWfd RUfhHdY6+cn8HFRm+2hM8AnXGXws9555KrUB5qihylGa8subX2Nn6UwN R1AkUTV74bU=
 .			172800	IN	DNSKEY	257 3 8 AwEAAa96jeuknZlaeSrvyAJj6ZHv28hhOKkx3rLGXVaC6rXTsDc449/c idltpkyGwCJNnOAlFNKF2jBosZBU5eeHspaQWOmOElZsjICMQMC3aeHb GiShvZsx4wMYSjH8e7Vrhbu6irwCzVBApESjbUdpWWmEnhathWu1jo+s iFUiRAAxm9qyJNg/wOZqqzL/dL/q8PkcRU5oUKEpUge71M3ej2/7CPqp dVwuMoTvoB+ZOT4YeGyxMvHmbrxlFzGOHOijtzN+u1TQNatX2XBuzZNQ 1K+s2CXkPIZo7s6JgZyvaBevYtxPvYLw4z9mR7K2vaF18UYH9Z9GNUUe ayffKC73PYc=
-.			86400	IN	ZONEMD	2026022302 1 1 5BC7072634147583CA71742F6F15771ABC142229C877CAEC49A27174 F6A942679C9E9A990ED927943535B6E751B2657E
+.			86400	IN	ZONEMD	2026022402 1 1 E587FC2924AF5C99D9990869D5CB9A61C9C7D35A6A02AD5FC44B4FC6 F4353D00D7B2A5EB0EAC3557ECA928B7254556FB
 aaa.			172800	IN	NS	a.nic.aaa.
 aaa.			172800	IN	NS	b.nic.aaa.
 aaa.			172800	IN	NS	c.nic.aaa.
@@ -8433,7 +8433,6 @@ il.			172800	IN	NS	nse.ns.il.
 il.			172800	IN	NS	ilns.ilan.net.il.
 il.			172800	IN	NS	lookup.iucc.ac.il.
 il.			86400	IN	DS	35088 13 2 AC84D274E6BF42857B41DEF52D8E6A23853B00FE76B7FB70B97484ED 49FEA182
-il.			86400	IN	DS	40239 13 2 687A4ABEB697C30E24277072E0380161B84A6B0759F4998C32602D46 4FEB0CA8
 lookup.iucc.ac.il.	172800	IN	A	128.139.34.240
 lookup.iucc.ac.il.	172800	IN	AAAA	2001:bf8:900:6::808b:22f0
 ilns.ilan.net.il.	172800	IN	A	128.139.35.5
@@ -9116,14 +9115,12 @@ y.nic.jnj.		172800	IN	A	212.18.248.161
 y.nic.jnj.		172800	IN	AAAA	2a04:2b00:13ee::161
 z.nic.jnj.		172800	IN	A	212.18.249.161
 z.nic.jnj.		172800	IN	AAAA	2a04:2b00:13ff::161
+jo.			172800	IN	NS	a.cctld-servers.net.jo.
 jo.			172800	IN	NS	b.cctld-servers.net.jo.
 jo.			172800	IN	NS	c.cctld-servers.net.jo.
 jo.			172800	IN	NS	d.cctld-servers.net.jo.
 jo.			172800	IN	NS	jo.cctld.authdns.ripe.net.
 jo.			172800	IN	NS	rip.psg.com.
-jo.			172800	IN	NS	petra.nic.gov.jo.
-petra.nic.gov.jo.	172800	IN	A	193.188.66.2
-petra.nic.gov.jo.	172800	IN	AAAA	2a02:9c0:0:407::2
 a.cctld-servers.net.jo.	172800	IN	A	193.188.66.2
 a.cctld-servers.net.jo.	172800	IN	AAAA	2a02:9c0:0:407::2
 b.cctld-servers.net.jo.	172800	IN	A	193.188.66.103
@@ -9363,24 +9360,12 @@ b0.nic.kerryproperties.	172800	IN	A	65.22.113.55
 b0.nic.kerryproperties.	172800	IN	AAAA	2a01:8840:6f::55
 c0.nic.kerryproperties.	172800	IN	A	65.22.114.55
 c0.nic.kerryproperties.	172800	IN	AAAA	2a01:8840:70::55
-kfh.			172800	IN	NS	a.nic.kfh.
-kfh.			172800	IN	NS	b.nic.kfh.
-kfh.			172800	IN	NS	c.nic.kfh.
-kfh.			172800	IN	NS	d.nic.kfh.
 kfh.			172800	IN	NS	ns01.trs-dns.com.
 kfh.			172800	IN	NS	ns01.trs-dns.net.
 kfh.			172800	IN	NS	ns10.trs-dns.org.
 kfh.			172800	IN	NS	ns10.trs-dns.info.
 kfh.			86400	IN	DS	19529 8 2 E6782B15580E48186716A8E819B8C8A382612E3518CDF0A40851543D 3211EC4A
 kfh.			86400	IN	DS	23849 8 2 025679B3FA1C06955DC8722820DC339E4D419A6198F053F98843E404 88BDB09C
-a.nic.kfh.		172800	IN	A	194.169.218.43
-a.nic.kfh.		172800	IN	AAAA	2001:67c:13cc::1:43
-b.nic.kfh.		172800	IN	A	185.24.64.43
-b.nic.kfh.		172800	IN	AAAA	2a04:2b00:13cc::1:43
-c.nic.kfh.		172800	IN	A	212.18.248.43
-c.nic.kfh.		172800	IN	AAAA	2a04:2b00:13ee::43
-d.nic.kfh.		172800	IN	A	212.18.249.43
-d.nic.kfh.		172800	IN	AAAA	2a04:2b00:13ff::43
 kg.			172800	IN	NS	kg.cctld.authdns.ripe.net.
 kg.			172800	IN	NS	ns.kg.
 kg.			172800	IN	NS	ns2.kg.
@@ -14752,7 +14737,7 @@ sa.			172800	IN	NS	p1.dns.sa.
 sa.			172800	IN	NS	s1.dns.sa.
 sa.			172800	IN	NS	s2.dns.sa.
 sa.			172800	IN	NS	sh1.dns.sa.
-sa.			86400	IN	DS	62932 8 2 2E80B1231D370F4933A26F19487946EACA1DB9D41A53831C2A9E7336 8BBBAAB5
+sa.			86400	IN	DS	2990 8 2 9F357B0A83134174B0E581C252AD172E9E5F750AB95A4C900C9655A9 19B560C0
 c1.dns.sa.		172800	IN	A	86.111.192.9
 c1.dns.sa.		172800	IN	AAAA	2001:67c:18c8:c0::c1
 c2.dns.sa.		172800	IN	A	86.111.196.9
@@ -20002,24 +19987,12 @@ y.nic.xn--ngbc5azd.	172800	IN	A	156.154.173.82
 y.nic.xn--ngbc5azd.	172800	IN	AAAA	2610:a1:1075::1:82
 z.nic.xn--ngbc5azd.	172800	IN	A	156.154.174.82
 z.nic.xn--ngbc5azd.	172800	IN	AAAA	2610:a1:1076::1:82
-xn--ngbe9e0a.		172800	IN	NS	a.nic.xn--ngbe9e0a.
-xn--ngbe9e0a.		172800	IN	NS	b.nic.xn--ngbe9e0a.
-xn--ngbe9e0a.		172800	IN	NS	c.nic.xn--ngbe9e0a.
-xn--ngbe9e0a.		172800	IN	NS	d.nic.xn--ngbe9e0a.
 xn--ngbe9e0a.		172800	IN	NS	ns01.trs-dns.com.
 xn--ngbe9e0a.		172800	IN	NS	ns01.trs-dns.net.
 xn--ngbe9e0a.		172800	IN	NS	ns10.trs-dns.org.
 xn--ngbe9e0a.		172800	IN	NS	ns10.trs-dns.info.
 xn--ngbe9e0a.		86400	IN	DS	5347 8 2 6E02D3EE5A203293F8CBAF20686AECD516E1363E231EC6DB68E78E9F 48090E47
 xn--ngbe9e0a.		86400	IN	DS	49747 8 2 6D343065191808281110ECE8C0A9CB89612B03355524A7CBBBF9DF0E 95CFCDCB
-a.nic.xn--ngbe9e0a.	172800	IN	A	194.169.218.22
-a.nic.xn--ngbe9e0a.	172800	IN	AAAA	2001:67c:13cc::1:22
-b.nic.xn--ngbe9e0a.	172800	IN	A	185.24.64.22
-b.nic.xn--ngbe9e0a.	172800	IN	AAAA	2a04:2b00:13cc::1:22
-c.nic.xn--ngbe9e0a.	172800	IN	A	212.18.248.22
-c.nic.xn--ngbe9e0a.	172800	IN	AAAA	2a04:2b00:13ee::22
-d.nic.xn--ngbe9e0a.	172800	IN	A	212.18.249.22
-d.nic.xn--ngbe9e0a.	172800	IN	AAAA	2a04:2b00:13ff::22
 xn--ngbrx.		172800	IN	NS	gtld.beta.aridns.net.au.
 xn--ngbrx.		172800	IN	NS	gtld.alpha.aridns.net.au.
 xn--ngbrx.		172800	IN	NS	gtld.delta.aridns.net.au.
