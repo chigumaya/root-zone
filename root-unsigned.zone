@@ -16,7 +16,7 @@
 .			172800	IN	DNSKEY	256 3 8 AwEAAeCYD6Z7WWKVLeuWgowKP+3g+Gs1cnLKq7a3CaQxQpv8bfuFVI0W nG33qaSH/Mw9IBgifrdzf4XY/DQLnyBJ9MfaOyAWuEaEmYJ+GQPiwVVf stGwSA1McfFJUttTgq2Huu74KARhtA8wPo/N3XcyYQtNhz+qCM5NBb3e cx/naw6sYab9LxS6f2cU0q03++BP5Ks0Uef8WJCa/1izCYE+vMkwoltV +tENa3hpXiZ7jle/xdgaZrPi5ZGmyLVI34g1XVYrNlsCCTmNvFQIfzW5 STFQFsQpizczyFn9r3LzSxxPCNwdlCG84bER0BmdwqbF6Tanv+FxMOav rahkj4wIy5k=
 .			172800	IN	DNSKEY	257 3 8 AwEAAaz/tAm8yTn4Mfeh5eyI96WSVexTBAvkMgJzkKTOiW1vkIbzxeF3 +/4RgWOq7HrxRixHlFlExOLAJr5emLvN7SWXgnLh4+B5xQlNVz8Og8kv ArMtNROxVQuCaSnIDdD5LKyWbRd2n9WGe2R8PzgCmr3EgVLrjyBxWezF 0jLHwVN8efS3rCj/EWgvIWgb9tarpVUDK/b58Da+sqqls3eNbuv7pr+e oZG+SrDK6nWeL3c6H5Apxz7LjVc1uTIdsIXxuOLYA4/ilBmSVIzuDWfd RUfhHdY6+cn8HFRm+2hM8AnXGXws9555KrUB5qihylGa8subX2Nn6UwN R1AkUTV74bU=
 .			172800	IN	DNSKEY	257 3 8 AwEAAa96jeuknZlaeSrvyAJj6ZHv28hhOKkx3rLGXVaC6rXTsDc449/c idltpkyGwCJNnOAlFNKF2jBosZBU5eeHspaQWOmOElZsjICMQMC3aeHb GiShvZsx4wMYSjH8e7Vrhbu6irwCzVBApESjbUdpWWmEnhathWu1jo+s iFUiRAAxm9qyJNg/wOZqqzL/dL/q8PkcRU5oUKEpUge71M3ej2/7CPqp dVwuMoTvoB+ZOT4YeGyxMvHmbrxlFzGOHOijtzN+u1TQNatX2XBuzZNQ 1K+s2CXkPIZo7s6JgZyvaBevYtxPvYLw4z9mR7K2vaF18UYH9Z9GNUUe ayffKC73PYc=
-.			86400	IN	ZONEMD	2026062600 1 1 1245E24CE490D2682D62CB0932B29511A08A4BAF271407FE65901DD7 76C9AC54855385F6C4E47055BE88FF40163258EB
+.			86400	IN	ZONEMD	2026062700 1 1 2E632877CBE8515283563F6E9C98AFF08500A3ECED11FF0E9C9446D1 25D20A9790003AEC60A1185378C462BA7A420F8E
 aaa.			172800	IN	NS	a.nic.aaa.
 aaa.			172800	IN	NS	b.nic.aaa.
 aaa.			172800	IN	NS	c.nic.aaa.
@@ -14820,26 +14820,26 @@ dnsc.nic.safe.		172800	IN	A	156.154.102.3
 dnsc.nic.safe.		172800	IN	AAAA	2610:a1:1009::3
 dnsd.nic.safe.		172800	IN	A	156.154.103.3
 dnsd.nic.safe.		172800	IN	AAAA	2610:a1:1010::3
-safety.			172800	IN	NS	a.nic.safety.
-safety.			172800	IN	NS	b.nic.safety.
-safety.			172800	IN	NS	c.nic.safety.
-safety.			172800	IN	NS	ns1.dns.nic.safety.
-safety.			172800	IN	NS	ns2.dns.nic.safety.
-safety.			172800	IN	NS	ns3.dns.nic.safety.
+safety.			172800	IN	NS	v0n0.nic.safety.
+safety.			172800	IN	NS	v0n1.nic.safety.
+safety.			172800	IN	NS	v0n2.nic.safety.
+safety.			172800	IN	NS	v0n3.nic.safety.
+safety.			172800	IN	NS	v2n0.nic.safety.
+safety.			172800	IN	NS	v2n1.nic.safety.
 safety.			86400	IN	DS	6139 8 2 01E166CB1C6A2797FBDEFFBE26B009A7A1F72905F476353537DFA637 54B479DE
 safety.			86400	IN	DS	43762 8 2 BF2D17C54E9DDE52EB37F0D242A1C4C1051E15C18A2C2661C7A6CA58 EE6C0407
-a.nic.safety.		172800	IN	A	37.209.192.10
-a.nic.safety.		172800	IN	AAAA	2001:dcd:1::10
-b.nic.safety.		172800	IN	A	37.209.194.10
-b.nic.safety.		172800	IN	AAAA	2001:dcd:2::10
-c.nic.safety.		172800	IN	A	37.209.196.10
-c.nic.safety.		172800	IN	AAAA	2001:dcd:3::10
-ns1.dns.nic.safety.	172800	IN	A	156.154.144.148
-ns1.dns.nic.safety.	172800	IN	AAAA	2610:a1:1071::94
-ns2.dns.nic.safety.	172800	IN	A	156.154.145.148
-ns2.dns.nic.safety.	172800	IN	AAAA	2610:a1:1072::94
-ns3.dns.nic.safety.	172800	IN	A	156.154.159.148
-ns3.dns.nic.safety.	172800	IN	AAAA	2610:a1:1073::94
+v0n0.nic.safety.	172800	IN	A	65.22.36.41
+v0n0.nic.safety.	172800	IN	AAAA	2a01:8840:26::41
+v0n1.nic.safety.	172800	IN	A	65.22.37.41
+v0n1.nic.safety.	172800	IN	AAAA	2a01:8840:27::41
+v0n2.nic.safety.	172800	IN	A	65.22.38.41
+v0n2.nic.safety.	172800	IN	AAAA	2a01:8840:28::41
+v0n3.nic.safety.	172800	IN	A	161.232.18.41
+v0n3.nic.safety.	172800	IN	AAAA	2a01:8840:10e::41
+v2n0.nic.safety.	172800	IN	A	65.22.39.41
+v2n0.nic.safety.	172800	IN	AAAA	2a01:8840:29::41
+v2n1.nic.safety.	172800	IN	A	161.232.19.41
+v2n1.nic.safety.	172800	IN	AAAA	2a01:8840:10f::41
 sakura.			172800	IN	NS	tld1.nic.sakura.
 sakura.			172800	IN	NS	tld2.nic.sakura.
 sakura.			172800	IN	NS	tld3.nic.sakura.
