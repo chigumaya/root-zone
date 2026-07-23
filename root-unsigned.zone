@@ -15,7 +15,7 @@
 .			172800	IN	DNSKEY	256 3 8 AwEAAeCYD6Z7WWKVLeuWgowKP+3g+Gs1cnLKq7a3CaQxQpv8bfuFVI0W nG33qaSH/Mw9IBgifrdzf4XY/DQLnyBJ9MfaOyAWuEaEmYJ+GQPiwVVf stGwSA1McfFJUttTgq2Huu74KARhtA8wPo/N3XcyYQtNhz+qCM5NBb3e cx/naw6sYab9LxS6f2cU0q03++BP5Ks0Uef8WJCa/1izCYE+vMkwoltV +tENa3hpXiZ7jle/xdgaZrPi5ZGmyLVI34g1XVYrNlsCCTmNvFQIfzW5 STFQFsQpizczyFn9r3LzSxxPCNwdlCG84bER0BmdwqbF6Tanv+FxMOav rahkj4wIy5k=
 .			172800	IN	DNSKEY	257 3 8 AwEAAaz/tAm8yTn4Mfeh5eyI96WSVexTBAvkMgJzkKTOiW1vkIbzxeF3 +/4RgWOq7HrxRixHlFlExOLAJr5emLvN7SWXgnLh4+B5xQlNVz8Og8kv ArMtNROxVQuCaSnIDdD5LKyWbRd2n9WGe2R8PzgCmr3EgVLrjyBxWezF 0jLHwVN8efS3rCj/EWgvIWgb9tarpVUDK/b58Da+sqqls3eNbuv7pr+e oZG+SrDK6nWeL3c6H5Apxz7LjVc1uTIdsIXxuOLYA4/ilBmSVIzuDWfd RUfhHdY6+cn8HFRm+2hM8AnXGXws9555KrUB5qihylGa8subX2Nn6UwN R1AkUTV74bU=
 .			172800	IN	DNSKEY	257 3 8 AwEAAa96jeuknZlaeSrvyAJj6ZHv28hhOKkx3rLGXVaC6rXTsDc449/c idltpkyGwCJNnOAlFNKF2jBosZBU5eeHspaQWOmOElZsjICMQMC3aeHb GiShvZsx4wMYSjH8e7Vrhbu6irwCzVBApESjbUdpWWmEnhathWu1jo+s iFUiRAAxm9qyJNg/wOZqqzL/dL/q8PkcRU5oUKEpUge71M3ej2/7CPqp dVwuMoTvoB+ZOT4YeGyxMvHmbrxlFzGOHOijtzN+u1TQNatX2XBuzZNQ 1K+s2CXkPIZo7s6JgZyvaBevYtxPvYLw4z9mR7K2vaF18UYH9Z9GNUUe ayffKC73PYc=
-.			86400	IN	ZONEMD	2026072101 1 1 6ED68E22C56D126DDE8F1DCDA78E9637230861AE160266980A173CCD E427EDA2BC6782405CE29B032D48DA2E2ADAE265
+.			86400	IN	ZONEMD	2026072301 1 1 A44A64C00BA0F6B39CAFD12736FD5CC877A4987C7C7AEC77980FEEAA 468F11B06BCB95C1B9536B52C56789851052AB79
 aaa.			172800	IN	NS	a.nic.aaa.
 aaa.			172800	IN	NS	b.nic.aaa.
 aaa.			172800	IN	NS	c.nic.aaa.
@@ -1889,24 +1889,12 @@ e.nic.bg.		172800	IN	A	185.143.80.1
 e.nic.bg.		172800	IN	AAAA	2a02:6a80:530e::1
 p.nic.bg.		172800	IN	A	204.61.216.110
 p.nic.bg.		172800	IN	AAAA	2001:500:14:6110:ad::1
-bh.			172800	IN	NS	a.nic.bh.
-bh.			172800	IN	NS	b.nic.bh.
-bh.			172800	IN	NS	c.nic.bh.
-bh.			172800	IN	NS	d.nic.bh.
 bh.			172800	IN	NS	ns01.trs-dns.com.
 bh.			172800	IN	NS	ns01.trs-dns.net.
 bh.			172800	IN	NS	ns10.trs-dns.org.
 bh.			172800	IN	NS	ns10.trs-dns.info.
 bh.			86400	IN	DS	17411 8 2 5585896549A2954516768F776E8A9E2610CBF5CBD7165389C0A54484 35C71185
 bh.			86400	IN	DS	62264 8 2 C4078EB7E70029E2BBED8F7271D9F7636C133746C0E3DC22EA7F1BFD A231B246
-a.nic.bh.		172800	IN	A	194.169.218.115
-a.nic.bh.		172800	IN	AAAA	2001:67c:13cc::1:115
-b.nic.bh.		172800	IN	A	185.24.64.115
-b.nic.bh.		172800	IN	AAAA	2a04:2b00:13cc::1:115
-c.nic.bh.		172800	IN	A	212.18.248.115
-c.nic.bh.		172800	IN	AAAA	2a04:2b00:13ee::115
-d.nic.bh.		172800	IN	A	212.18.249.115
-d.nic.bh.		172800	IN	AAAA	2a04:2b00:13ff::115
 bharti.			172800	IN	NS	a.nic.bharti.
 bharti.			172800	IN	NS	b.nic.bharti.
 bharti.			172800	IN	NS	c.nic.bharti.
@@ -5409,6 +5397,7 @@ edu.			172800	IN	NS	m.edu-servers.net.
 edu.			86400	IN	DS	35663 13 2 A2E1614291831A4746B5AC52B4B345357687271E85353082741F1CF3 D06A4C1D
 pendragon.cs.purdue.edu. 172800	IN	A	128.10.2.5
 gold.uog.edu.		172800	IN	A	168.123.250.66
+gold-test.uog.edu.	172800	IN	A	168.123.250.70
 green.uog.edu.		172800	IN	A	168.123.250.56
 phloem.uoregon.edu.	172800	IN	A	128.223.32.35
 phloem.uoregon.edu.	172800	IN	AAAA	2001:468:d01:20::80df:2023
@@ -7580,6 +7569,7 @@ gu.			172800	IN	NS	gu.cctld.authdns.ripe.net.
 gu.			172800	IN	NS	gold.uog.edu.
 gu.			172800	IN	NS	green.uog.edu.
 gu.			172800	IN	NS	phloem.uoregon.edu.
+gu.			172800	IN	NS	gold-test.uog.edu.
 gucci.			172800	IN	NS	dns1.nic.gucci.
 gucci.			172800	IN	NS	dns2.nic.gucci.
 gucci.			172800	IN	NS	dns3.nic.gucci.
@@ -14673,7 +14663,6 @@ ruhr.			172800	IN	NS	b.nic.ruhr.
 ruhr.			172800	IN	NS	c.nic.ruhr.
 ruhr.			172800	IN	NS	d.nic.ruhr.
 ruhr.			86400	IN	DS	35633 13 2 470D5916105A40ECC204FD025AAD5E43E44C82747C6C3C5130462F9B 7396E9A5
-ruhr.			86400	IN	DS	46252 10 2 3DB9DB25D3B8E13FBCB4EBA53F61C7CE156831DCE66D4A19747D17F8 AB278FDB
 a.nic.ruhr.		172800	IN	A	194.169.218.155
 a.nic.ruhr.		172800	IN	AAAA	2001:67c:13cc::1:155
 b.nic.ruhr.		172800	IN	A	185.24.64.155
@@ -18526,6 +18515,11 @@ ns5.dns.nic.weatherchannel. 172800 IN	A	156.154.157.179
 ns5.dns.nic.weatherchannel. 172800 IN	AAAA	2610:a1:1075::b3
 ns6.dns.nic.weatherchannel. 172800 IN	A	156.154.158.179
 ns6.dns.nic.weatherchannel. 172800 IN	AAAA	2610:a1:1076::b3
+web.			172800	IN	NS	ac1.nstld.com.
+web.			172800	IN	NS	ac2.nstld.com.
+web.			172800	IN	NS	ac3.nstld.com.
+web.			172800	IN	NS	ac4.nstld.com.
+web.			86400	IN	DS	17965 13 2 FFBC80B0436C15FCAA63C8F60A89349351D09F3A79CAB6352681E567 D178E827
 webcam.			172800	IN	NS	a.nic.webcam.
 webcam.			172800	IN	NS	b.nic.webcam.
 webcam.			172800	IN	NS	c.nic.webcam.
@@ -19869,24 +19863,12 @@ xn--mgbca7dzdo.		172800	IN	NS	gtld.delta.aridns.net.au.
 xn--mgbca7dzdo.		172800	IN	NS	gtld.gamma.aridns.net.au.
 xn--mgbca7dzdo.		86400	IN	DS	1909 8 1 D5A6F96664AE0D000A01B196C4348E7E231D95F8
 xn--mgbca7dzdo.		86400	IN	DS	1909 8 2 F62B4E977CBA32CEF37856A9F919CE405EB998F04D4ABB309F1F9B86 C105CA72
-xn--mgbcpq6gpa1a.	172800	IN	NS	a.nic.xn--mgbcpq6gpa1a.
-xn--mgbcpq6gpa1a.	172800	IN	NS	b.nic.xn--mgbcpq6gpa1a.
-xn--mgbcpq6gpa1a.	172800	IN	NS	c.nic.xn--mgbcpq6gpa1a.
-xn--mgbcpq6gpa1a.	172800	IN	NS	d.nic.xn--mgbcpq6gpa1a.
 xn--mgbcpq6gpa1a.	172800	IN	NS	ns01.trs-dns.com.
 xn--mgbcpq6gpa1a.	172800	IN	NS	ns01.trs-dns.net.
 xn--mgbcpq6gpa1a.	172800	IN	NS	ns10.trs-dns.org.
 xn--mgbcpq6gpa1a.	172800	IN	NS	ns10.trs-dns.info.
 xn--mgbcpq6gpa1a.	86400	IN	DS	18404 8 2 1DBC70CB85267DA1054F652AC0B4AEEB76F17FB9648A490F4A0BB0D9 34BF6AC3
 xn--mgbcpq6gpa1a.	86400	IN	DS	43307 8 2 F81DACC26855561EC37FFD774F722C2C5F07A181C611114AE2872446 0001FD39
-a.nic.xn--mgbcpq6gpa1a.	172800	IN	A	194.169.218.115
-a.nic.xn--mgbcpq6gpa1a.	172800	IN	AAAA	2001:67c:13cc::1:115
-b.nic.xn--mgbcpq6gpa1a.	172800	IN	A	185.24.64.115
-b.nic.xn--mgbcpq6gpa1a.	172800	IN	AAAA	2a04:2b00:13cc::1:115
-c.nic.xn--mgbcpq6gpa1a.	172800	IN	A	212.18.248.115
-c.nic.xn--mgbcpq6gpa1a.	172800	IN	AAAA	2a04:2b00:13ee::115
-d.nic.xn--mgbcpq6gpa1a.	172800	IN	A	212.18.249.115
-d.nic.xn--mgbcpq6gpa1a.	172800	IN	AAAA	2a04:2b00:13ff::115
 xn--mgberp4a5d4ar.	172800	IN	NS	c1.dns.sa.
 xn--mgberp4a5d4ar.	172800	IN	NS	c2.dns.sa.
 xn--mgberp4a5d4ar.	172800	IN	NS	i1.dns.sa.
