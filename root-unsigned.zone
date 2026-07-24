@@ -15,7 +15,7 @@
 .			172800	IN	DNSKEY	256 3 8 AwEAAeCYD6Z7WWKVLeuWgowKP+3g+Gs1cnLKq7a3CaQxQpv8bfuFVI0W nG33qaSH/Mw9IBgifrdzf4XY/DQLnyBJ9MfaOyAWuEaEmYJ+GQPiwVVf stGwSA1McfFJUttTgq2Huu74KARhtA8wPo/N3XcyYQtNhz+qCM5NBb3e cx/naw6sYab9LxS6f2cU0q03++BP5Ks0Uef8WJCa/1izCYE+vMkwoltV +tENa3hpXiZ7jle/xdgaZrPi5ZGmyLVI34g1XVYrNlsCCTmNvFQIfzW5 STFQFsQpizczyFn9r3LzSxxPCNwdlCG84bER0BmdwqbF6Tanv+FxMOav rahkj4wIy5k=
 .			172800	IN	DNSKEY	257 3 8 AwEAAaz/tAm8yTn4Mfeh5eyI96WSVexTBAvkMgJzkKTOiW1vkIbzxeF3 +/4RgWOq7HrxRixHlFlExOLAJr5emLvN7SWXgnLh4+B5xQlNVz8Og8kv ArMtNROxVQuCaSnIDdD5LKyWbRd2n9WGe2R8PzgCmr3EgVLrjyBxWezF 0jLHwVN8efS3rCj/EWgvIWgb9tarpVUDK/b58Da+sqqls3eNbuv7pr+e oZG+SrDK6nWeL3c6H5Apxz7LjVc1uTIdsIXxuOLYA4/ilBmSVIzuDWfd RUfhHdY6+cn8HFRm+2hM8AnXGXws9555KrUB5qihylGa8subX2Nn6UwN R1AkUTV74bU=
 .			172800	IN	DNSKEY	257 3 8 AwEAAa96jeuknZlaeSrvyAJj6ZHv28hhOKkx3rLGXVaC6rXTsDc449/c idltpkyGwCJNnOAlFNKF2jBosZBU5eeHspaQWOmOElZsjICMQMC3aeHb GiShvZsx4wMYSjH8e7Vrhbu6irwCzVBApESjbUdpWWmEnhathWu1jo+s iFUiRAAxm9qyJNg/wOZqqzL/dL/q8PkcRU5oUKEpUge71M3ej2/7CPqp dVwuMoTvoB+ZOT4YeGyxMvHmbrxlFzGOHOijtzN+u1TQNatX2XBuzZNQ 1K+s2CXkPIZo7s6JgZyvaBevYtxPvYLw4z9mR7K2vaF18UYH9Z9GNUUe ayffKC73PYc=
-.			86400	IN	ZONEMD	2026072301 1 1 A44A64C00BA0F6B39CAFD12736FD5CC877A4987C7C7AEC77980FEEAA 468F11B06BCB95C1B9536B52C56789851052AB79
+.			86400	IN	ZONEMD	2026072400 1 1 C54A2F38BAEB57A39AD78B198363AC9CCDC44D46C5B37DC9BFE95C1E AD5992DE2F5808F65D51B9A1F6E39E458915E81D
 aaa.			172800	IN	NS	a.nic.aaa.
 aaa.			172800	IN	NS	b.nic.aaa.
 aaa.			172800	IN	NS	c.nic.aaa.
@@ -12028,8 +12028,6 @@ sm.cctld.authdns.ripe.net. 172800 IN	A	193.0.9.110
 sm.cctld.authdns.ripe.net. 172800 IN	AAAA	2a13:27c0:30::110
 sn.cctld.authdns.ripe.net. 172800 IN	A	193.0.9.111
 sn.cctld.authdns.ripe.net. 172800 IN	AAAA	2a13:27c0:30::111
-sy.cctld.authdns.ripe.net. 172800 IN	A	193.0.9.113
-sy.cctld.authdns.ripe.net. 172800 IN	AAAA	2a13:27c0:30::113
 sz.cctld.authdns.ripe.net. 172800 IN	A	193.0.9.114
 sz.cctld.authdns.ripe.net. 172800 IN	AAAA	2a13:27c0:30::114
 tj.cctld.authdns.ripe.net. 172800 IN	A	193.0.9.117
@@ -16483,7 +16481,6 @@ ns3.ns.sx.		172800	IN	A	185.159.199.10
 ns3.ns.sx.		172800	IN	AAAA	2620:10a:80ac::10
 ns4.ns.sx.		172800	IN	A	45.142.220.101
 ns4.ns.sx.		172800	IN	AAAA	2a0e:dbc0::101
-sy.			172800	IN	NS	sy.cctld.authdns.ripe.net.
 sy.			172800	IN	NS	ns1.tld.sy.
 sy.			172800	IN	NS	pch.anycast.tld.sy.
 pch.anycast.tld.sy.	172800	IN	A	204.61.216.71
@@ -20020,7 +20017,6 @@ xn--o3cw4h.		172800	IN	NS	p.thains.co.th.
 xn--o3cw4h.		172800	IN	NS	ns.thnic.net.
 xn--o3cw4h.		172800	IN	NS	nn1.thains.co.th.
 xn--o3cw4h.		86400	IN	DS	27061 8 2 53856679AC45EA6562EF4ECD2DE7AEA57D786870979F09C4BC1D5244 C2E2A9C9
-xn--ogbpf8fl.		172800	IN	NS	sy.cctld.authdns.ripe.net.
 xn--ogbpf8fl.		172800	IN	NS	ns1.tld.sy.
 xn--ogbpf8fl.		172800	IN	NS	pch.anycast.tld.sy.
 xn--otu796d.		172800	IN	NS	a.zdnscloud.cn.
