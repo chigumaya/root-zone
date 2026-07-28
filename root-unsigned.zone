@@ -15,7 +15,7 @@
 .			172800	IN	DNSKEY	256 3 8 AwEAAeCYD6Z7WWKVLeuWgowKP+3g+Gs1cnLKq7a3CaQxQpv8bfuFVI0W nG33qaSH/Mw9IBgifrdzf4XY/DQLnyBJ9MfaOyAWuEaEmYJ+GQPiwVVf stGwSA1McfFJUttTgq2Huu74KARhtA8wPo/N3XcyYQtNhz+qCM5NBb3e cx/naw6sYab9LxS6f2cU0q03++BP5Ks0Uef8WJCa/1izCYE+vMkwoltV +tENa3hpXiZ7jle/xdgaZrPi5ZGmyLVI34g1XVYrNlsCCTmNvFQIfzW5 STFQFsQpizczyFn9r3LzSxxPCNwdlCG84bER0BmdwqbF6Tanv+FxMOav rahkj4wIy5k=
 .			172800	IN	DNSKEY	257 3 8 AwEAAaz/tAm8yTn4Mfeh5eyI96WSVexTBAvkMgJzkKTOiW1vkIbzxeF3 +/4RgWOq7HrxRixHlFlExOLAJr5emLvN7SWXgnLh4+B5xQlNVz8Og8kv ArMtNROxVQuCaSnIDdD5LKyWbRd2n9WGe2R8PzgCmr3EgVLrjyBxWezF 0jLHwVN8efS3rCj/EWgvIWgb9tarpVUDK/b58Da+sqqls3eNbuv7pr+e oZG+SrDK6nWeL3c6H5Apxz7LjVc1uTIdsIXxuOLYA4/ilBmSVIzuDWfd RUfhHdY6+cn8HFRm+2hM8AnXGXws9555KrUB5qihylGa8subX2Nn6UwN R1AkUTV74bU=
 .			172800	IN	DNSKEY	257 3 8 AwEAAa96jeuknZlaeSrvyAJj6ZHv28hhOKkx3rLGXVaC6rXTsDc449/c idltpkyGwCJNnOAlFNKF2jBosZBU5eeHspaQWOmOElZsjICMQMC3aeHb GiShvZsx4wMYSjH8e7Vrhbu6irwCzVBApESjbUdpWWmEnhathWu1jo+s iFUiRAAxm9qyJNg/wOZqqzL/dL/q8PkcRU5oUKEpUge71M3ej2/7CPqp dVwuMoTvoB+ZOT4YeGyxMvHmbrxlFzGOHOijtzN+u1TQNatX2XBuzZNQ 1K+s2CXkPIZo7s6JgZyvaBevYtxPvYLw4z9mR7K2vaF18UYH9Z9GNUUe ayffKC73PYc=
-.			86400	IN	ZONEMD	2026072601 1 1 274C13BD9676C6267888AB9FB5C68B300F61C0F8E8119E23CF1D1EE4 1902A041F756877C88C602DD05ABF772010E3DD5
+.			86400	IN	ZONEMD	2026072702 1 1 89B90799FFAD73919B16670447DCDB1398A5E020E39FE26AFA039335 27A02FE5E140E950AB401897B6108885251D2D70
 aaa.			172800	IN	NS	a.nic.aaa.
 aaa.			172800	IN	NS	b.nic.aaa.
 aaa.			172800	IN	NS	c.nic.aaa.
@@ -14042,15 +14042,18 @@ ns3.dns.nic.racing.	172800	IN	A	156.154.171.33
 ns3.dns.nic.racing.	172800	IN	AAAA	2610:a1:1073::1:21
 radio.			172800	IN	NS	a.nic.radio.
 radio.			172800	IN	NS	b.nic.radio.
-radio.			172800	IN	NS	anycast9.irondns.net.
-radio.			172800	IN	NS	anycast10.irondns.net.
-radio.			172800	IN	NS	anycast23.irondns.net.
-radio.			172800	IN	NS	anycast24.irondns.net.
+radio.			172800	IN	NS	c.nic.radio.
+radio.			172800	IN	NS	d.nic.radio.
+radio.			86400	IN	DS	8022 10 2 0803CB1E944B9A6416D0E2F7A071D03A87754B0804F8833F63D250DD 080A5590
 radio.			86400	IN	DS	62727 10 2 3863E4A0C36A262785C1703B5CFF54CDBD56CD40BB414B45599848CE 972E26B9
 a.nic.radio.		172800	IN	A	194.169.218.21
 a.nic.radio.		172800	IN	AAAA	2001:67c:13cc::1:21
 b.nic.radio.		172800	IN	A	185.24.64.21
 b.nic.radio.		172800	IN	AAAA	2a04:2b00:13cc::1:21
+c.nic.radio.		172800	IN	A	212.18.248.21
+c.nic.radio.		172800	IN	AAAA	2a04:2b00:13ee::21
+d.nic.radio.		172800	IN	A	212.18.249.21
+d.nic.radio.		172800	IN	AAAA	2a04:2b00:13ff::21
 re.			172800	IN	NS	d.nic.fr.
 re.			172800	IN	NS	f.ext.nic.fr.
 re.			172800	IN	NS	g.ext.nic.fr.
@@ -16297,6 +16300,7 @@ v2n1.nic.style.		172800	IN	A	161.232.17.46
 v2n1.nic.style.		172800	IN	AAAA	2a01:8840:fb::46
 su.			172800	IN	NS	a.dns.ripn.net.
 su.			172800	IN	NS	b.dns.ripn.net.
+su.			172800	IN	NS	c.tld-servers.ru.
 su.			172800	IN	NS	d.dns.ripn.net.
 su.			172800	IN	NS	e.dns.ripn.net.
 su.			172800	IN	NS	f.dns.ripn.net.
@@ -16638,6 +16642,7 @@ c0.nic.tatamotors.	172800	IN	A	65.22.114.69
 c0.nic.tatamotors.	172800	IN	AAAA	2a01:8840:70::69
 tatar.			172800	IN	NS	a.dns.ripn.net.
 tatar.			172800	IN	NS	b.dns.ripn.net.
+tatar.			172800	IN	NS	c.tld-servers.ru.
 tatar.			172800	IN	NS	d.dns.ripn.net.
 tatar.			172800	IN	NS	e.dns.ripn.net.
 tatar.			172800	IN	NS	f.dns.ripn.net.
@@ -19399,6 +19404,7 @@ xn--czru2d.		172800	IN	NS	j.zdnscloud.com.
 xn--czru2d.		86400	IN	DS	62552 8 2 A9400022E8AC90989AA6A0ECD9003DADC0902982336BAFBA4CE68E0F B15A8391
 xn--d1acj3b.		172800	IN	NS	a.dns.ripn.net.
 xn--d1acj3b.		172800	IN	NS	b.dns.ripn.net.
+xn--d1acj3b.		172800	IN	NS	c.tld-servers.ru.
 xn--d1acj3b.		172800	IN	NS	d.dns.ripn.net.
 xn--d1acj3b.		172800	IN	NS	e.dns.ripn.net.
 xn--d1acj3b.		172800	IN	NS	f.dns.ripn.net.
