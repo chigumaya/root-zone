@@ -15,7 +15,7 @@
 .			172800	IN	DNSKEY	256 3 8 AwEAAeCYD6Z7WWKVLeuWgowKP+3g+Gs1cnLKq7a3CaQxQpv8bfuFVI0W nG33qaSH/Mw9IBgifrdzf4XY/DQLnyBJ9MfaOyAWuEaEmYJ+GQPiwVVf stGwSA1McfFJUttTgq2Huu74KARhtA8wPo/N3XcyYQtNhz+qCM5NBb3e cx/naw6sYab9LxS6f2cU0q03++BP5Ks0Uef8WJCa/1izCYE+vMkwoltV +tENa3hpXiZ7jle/xdgaZrPi5ZGmyLVI34g1XVYrNlsCCTmNvFQIfzW5 STFQFsQpizczyFn9r3LzSxxPCNwdlCG84bER0BmdwqbF6Tanv+FxMOav rahkj4wIy5k=
 .			172800	IN	DNSKEY	257 3 8 AwEAAaz/tAm8yTn4Mfeh5eyI96WSVexTBAvkMgJzkKTOiW1vkIbzxeF3 +/4RgWOq7HrxRixHlFlExOLAJr5emLvN7SWXgnLh4+B5xQlNVz8Og8kv ArMtNROxVQuCaSnIDdD5LKyWbRd2n9WGe2R8PzgCmr3EgVLrjyBxWezF 0jLHwVN8efS3rCj/EWgvIWgb9tarpVUDK/b58Da+sqqls3eNbuv7pr+e oZG+SrDK6nWeL3c6H5Apxz7LjVc1uTIdsIXxuOLYA4/ilBmSVIzuDWfd RUfhHdY6+cn8HFRm+2hM8AnXGXws9555KrUB5qihylGa8subX2Nn6UwN R1AkUTV74bU=
 .			172800	IN	DNSKEY	257 3 8 AwEAAa96jeuknZlaeSrvyAJj6ZHv28hhOKkx3rLGXVaC6rXTsDc449/c idltpkyGwCJNnOAlFNKF2jBosZBU5eeHspaQWOmOElZsjICMQMC3aeHb GiShvZsx4wMYSjH8e7Vrhbu6irwCzVBApESjbUdpWWmEnhathWu1jo+s iFUiRAAxm9qyJNg/wOZqqzL/dL/q8PkcRU5oUKEpUge71M3ej2/7CPqp dVwuMoTvoB+ZOT4YeGyxMvHmbrxlFzGOHOijtzN+u1TQNatX2XBuzZNQ 1K+s2CXkPIZo7s6JgZyvaBevYtxPvYLw4z9mR7K2vaF18UYH9Z9GNUUe ayffKC73PYc=
-.			86400	IN	ZONEMD	2026082700 1 1 CCD0EE6327244774810F290574E6C9063E88A439C10B5B53EBF5F420 6E58C0C08B1CB86F8CD162114538639A4ED53D90
+.			86400	IN	ZONEMD	2026082800 1 1 29E2E00FD608517389541FFF4274100152F1B7E62D30D03FB60BBF42 93147648BB83BDC33FB901A0E873BDAFC39B9061
 aaa.			172800	IN	NS	a.nic.aaa.
 aaa.			172800	IN	NS	b.nic.aaa.
 aaa.			172800	IN	NS	c.nic.aaa.
@@ -2355,7 +2355,6 @@ bostik.			172800	IN	NS	d.nic.fr.
 bostik.			172800	IN	NS	f.ext.nic.fr.
 bostik.			172800	IN	NS	g.ext.nic.fr.
 bostik.			86400	IN	DS	15906 13 2 716BFD888F02F8FC2C568F20B530A836D82476E9E6E56C6DB1BB0F1E 98767B68
-bostik.			86400	IN	DS	18147 13 2 E570BFF87AF9244279302E8AC77932222143C62AD60D6065B3BF6D69 1EF141FF
 boston.			172800	IN	NS	a.nic.boston.
 boston.			172800	IN	NS	b.nic.boston.
 boston.			172800	IN	NS	c.nic.boston.
@@ -19019,6 +19018,10 @@ xn--1qqw23a.		172800	IN	NS	tc.ngtld.cn.
 xn--1qqw23a.		172800	IN	NS	td.ngtld.cn.
 xn--1qqw23a.		172800	IN	NS	te.ngtld.cn.
 xn--1qqw23a.		86400	IN	DS	44374 8 2 D8C60DA4F66CA9D0E49C9CBF069578AEC58F59AFD73D08F8D8765BF2 269D39D8
+xn--2scrj9c.		172800	IN	NS	ns1.registry.in.
+xn--2scrj9c.		172800	IN	NS	ns2.registry.in.
+xn--2scrj9c.		172800	IN	NS	ns3.registry.in.
+xn--2scrj9c.		172800	IN	NS	ns4.registry.in.
 xn--2scrj9c.		172800	IN	NS	ns01.trs-dns.com.
 xn--2scrj9c.		172800	IN	NS	ns01.trs-dns.net.
 xn--2scrj9c.		172800	IN	NS	ns10.trs-dns.org.
@@ -19055,6 +19058,10 @@ xn--3e0b707e.		172800	IN	NS	e.dns.kr.
 xn--3e0b707e.		172800	IN	NS	f.dns.kr.
 xn--3e0b707e.		172800	IN	NS	g.dns.kr.
 xn--3e0b707e.		86400	IN	DS	48379 8 2 88372B74ADB821C79FAC26E1883CC6BD96FF6EB97AAA1A9486BB4B3B 26076D02
+xn--3hcrj9c.		172800	IN	NS	ns1.registry.in.
+xn--3hcrj9c.		172800	IN	NS	ns2.registry.in.
+xn--3hcrj9c.		172800	IN	NS	ns3.registry.in.
+xn--3hcrj9c.		172800	IN	NS	ns4.registry.in.
 xn--3hcrj9c.		172800	IN	NS	ns01.trs-dns.com.
 xn--3hcrj9c.		172800	IN	NS	ns01.trs-dns.net.
 xn--3hcrj9c.		172800	IN	NS	ns10.trs-dns.org.
@@ -19070,11 +19077,19 @@ xn--42c2d9a.		172800	IN	NS	ac2.nstld.com.
 xn--42c2d9a.		172800	IN	NS	ac3.nstld.com.
 xn--42c2d9a.		172800	IN	NS	ac4.nstld.com.
 xn--42c2d9a.		86400	IN	DS	33611 13 2 A5BE7DA1B4F95D47F6F919767778DEAC4A1310BA10AF2DCD765119C0 29D74BEF
+xn--45br5cyl.		172800	IN	NS	ns1.registry.in.
+xn--45br5cyl.		172800	IN	NS	ns2.registry.in.
+xn--45br5cyl.		172800	IN	NS	ns3.registry.in.
+xn--45br5cyl.		172800	IN	NS	ns4.registry.in.
 xn--45br5cyl.		172800	IN	NS	ns01.trs-dns.com.
 xn--45br5cyl.		172800	IN	NS	ns01.trs-dns.net.
 xn--45br5cyl.		172800	IN	NS	ns10.trs-dns.org.
 xn--45br5cyl.		172800	IN	NS	ns10.trs-dns.info.
 xn--45br5cyl.		86400	IN	DS	23186 13 2 5F774B0898C4971293F83F2A305D5D6EBFAA90EE926800F76336552E 64C12C77
+xn--45brj9c.		172800	IN	NS	ns1.registry.in.
+xn--45brj9c.		172800	IN	NS	ns2.registry.in.
+xn--45brj9c.		172800	IN	NS	ns3.registry.in.
+xn--45brj9c.		172800	IN	NS	ns4.registry.in.
 xn--45brj9c.		172800	IN	NS	ns01.trs-dns.com.
 xn--45brj9c.		172800	IN	NS	ns01.trs-dns.net.
 xn--45brj9c.		172800	IN	NS	ns10.trs-dns.org.
@@ -19536,6 +19551,10 @@ xn--flw351e.		172800	IN	NS	ns-tld3.charlestonroadregistry.com.
 xn--flw351e.		172800	IN	NS	ns-tld4.charlestonroadregistry.com.
 xn--flw351e.		172800	IN	NS	ns-tld5.charlestonroadregistry.com.
 xn--flw351e.		86400	IN	DS	48919 8 2 AAACFE5EFE147EF640DBA9107A36F9E43BC2B3F736A538A680CD1C01 AAFE41FB
+xn--fpcrj9c3d.		172800	IN	NS	ns1.registry.in.
+xn--fpcrj9c3d.		172800	IN	NS	ns2.registry.in.
+xn--fpcrj9c3d.		172800	IN	NS	ns3.registry.in.
+xn--fpcrj9c3d.		172800	IN	NS	ns4.registry.in.
 xn--fpcrj9c3d.		172800	IN	NS	ns01.trs-dns.com.
 xn--fpcrj9c3d.		172800	IN	NS	ns01.trs-dns.net.
 xn--fpcrj9c3d.		172800	IN	NS	ns10.trs-dns.org.
@@ -19600,6 +19619,10 @@ v2n0.nic.xn--gckr3f0f.	172800	IN	A	65.22.79.8
 v2n0.nic.xn--gckr3f0f.	172800	IN	AAAA	2a01:8840:4d::8
 v2n1.nic.xn--gckr3f0f.	172800	IN	A	161.232.39.8
 v2n1.nic.xn--gckr3f0f.	172800	IN	AAAA	2a01:8840:10d::8
+xn--gecrj9c.		172800	IN	NS	ns1.registry.in.
+xn--gecrj9c.		172800	IN	NS	ns2.registry.in.
+xn--gecrj9c.		172800	IN	NS	ns3.registry.in.
+xn--gecrj9c.		172800	IN	NS	ns4.registry.in.
 xn--gecrj9c.		172800	IN	NS	ns01.trs-dns.com.
 xn--gecrj9c.		172800	IN	NS	ns01.trs-dns.net.
 xn--gecrj9c.		172800	IN	NS	ns10.trs-dns.org.
@@ -19624,16 +19647,28 @@ v2n0.nic.xn--gk3at1e.	172800	IN	A	65.22.79.9
 v2n0.nic.xn--gk3at1e.	172800	IN	AAAA	2a01:8840:4d::9
 v2n1.nic.xn--gk3at1e.	172800	IN	A	161.232.39.9
 v2n1.nic.xn--gk3at1e.	172800	IN	AAAA	2a01:8840:10d::9
+xn--h2breg3eve.		172800	IN	NS	ns1.registry.in.
+xn--h2breg3eve.		172800	IN	NS	ns2.registry.in.
+xn--h2breg3eve.		172800	IN	NS	ns3.registry.in.
+xn--h2breg3eve.		172800	IN	NS	ns4.registry.in.
 xn--h2breg3eve.		172800	IN	NS	ns01.trs-dns.com.
 xn--h2breg3eve.		172800	IN	NS	ns01.trs-dns.net.
 xn--h2breg3eve.		172800	IN	NS	ns10.trs-dns.org.
 xn--h2breg3eve.		172800	IN	NS	ns10.trs-dns.info.
 xn--h2breg3eve.		86400	IN	DS	46995 13 2 F99ABE173ACDCB7DDAEE32D0BF5EA159D61553552C9124CB6C0A70B5 2BEC3DA9
+xn--h2brj9c.		172800	IN	NS	ns1.registry.in.
+xn--h2brj9c.		172800	IN	NS	ns2.registry.in.
+xn--h2brj9c.		172800	IN	NS	ns3.registry.in.
+xn--h2brj9c.		172800	IN	NS	ns4.registry.in.
 xn--h2brj9c.		172800	IN	NS	ns01.trs-dns.com.
 xn--h2brj9c.		172800	IN	NS	ns01.trs-dns.net.
 xn--h2brj9c.		172800	IN	NS	ns10.trs-dns.org.
 xn--h2brj9c.		172800	IN	NS	ns10.trs-dns.info.
 xn--h2brj9c.		86400	IN	DS	19963 13 2 805C0F77B41D0D80CD8346BE7D3341442FD531654EA88C7001BC4D86 A8098347
+xn--h2brj9c8c.		172800	IN	NS	ns1.registry.in.
+xn--h2brj9c8c.		172800	IN	NS	ns2.registry.in.
+xn--h2brj9c8c.		172800	IN	NS	ns3.registry.in.
+xn--h2brj9c8c.		172800	IN	NS	ns4.registry.in.
 xn--h2brj9c8c.		172800	IN	NS	ns01.trs-dns.com.
 xn--h2brj9c8c.		172800	IN	NS	ns01.trs-dns.net.
 xn--h2brj9c8c.		172800	IN	NS	ns10.trs-dns.org.
@@ -19856,11 +19891,19 @@ xn--mgbayh7gpa.		172800	IN	NS	c.cctld-servers.net.jo.
 xn--mgbayh7gpa.		172800	IN	NS	d.cctld-servers.net.jo.
 xn--mgbayh7gpa.		172800	IN	NS	jo.cctld.authdns.ripe.net.
 xn--mgbayh7gpa.		86400	IN	DS	31715 8 2 E7B5191787C7DB3C20BFCF917807791EB09917E887EBB7CBB3D11678 E9767AD1
+xn--mgbbh1a.		172800	IN	NS	ns1.registry.in.
+xn--mgbbh1a.		172800	IN	NS	ns2.registry.in.
+xn--mgbbh1a.		172800	IN	NS	ns3.registry.in.
+xn--mgbbh1a.		172800	IN	NS	ns4.registry.in.
 xn--mgbbh1a.		172800	IN	NS	ns01.trs-dns.com.
 xn--mgbbh1a.		172800	IN	NS	ns01.trs-dns.net.
 xn--mgbbh1a.		172800	IN	NS	ns10.trs-dns.org.
 xn--mgbbh1a.		172800	IN	NS	ns10.trs-dns.info.
 xn--mgbbh1a.		86400	IN	DS	4530 13 2 E178C59327C8C2DA8E66338AB5254114CE5AD7355BEA5D0EAE46ABBA 957D49B4
+xn--mgbbh1a71e.		172800	IN	NS	ns1.registry.in.
+xn--mgbbh1a71e.		172800	IN	NS	ns2.registry.in.
+xn--mgbbh1a71e.		172800	IN	NS	ns3.registry.in.
+xn--mgbbh1a71e.		172800	IN	NS	ns4.registry.in.
 xn--mgbbh1a71e.		172800	IN	NS	ns01.trs-dns.com.
 xn--mgbbh1a71e.		172800	IN	NS	ns01.trs-dns.net.
 xn--mgbbh1a71e.		172800	IN	NS	ns10.trs-dns.org.
@@ -19896,6 +19939,10 @@ xn--mgberp4a5d4ar.	172800	IN	NS	s1.dns.sa.
 xn--mgberp4a5d4ar.	172800	IN	NS	s2.dns.sa.
 xn--mgberp4a5d4ar.	172800	IN	NS	sh1.dns.sa.
 xn--mgberp4a5d4ar.	86400	IN	DS	13607 8 2 077575475C021EAE1F28829578B9D405B4BD35A707671243C76371B5 CA8E41C2
+xn--mgbgu82a.		172800	IN	NS	ns1.registry.in.
+xn--mgbgu82a.		172800	IN	NS	ns2.registry.in.
+xn--mgbgu82a.		172800	IN	NS	ns3.registry.in.
+xn--mgbgu82a.		172800	IN	NS	ns4.registry.in.
 xn--mgbgu82a.		172800	IN	NS	ns01.trs-dns.com.
 xn--mgbgu82a.		172800	IN	NS	ns01.trs-dns.net.
 xn--mgbgu82a.		172800	IN	NS	ns10.trs-dns.org.
@@ -20131,11 +20178,19 @@ v2n0.nic.xn--rovu88b.	172800	IN	A	65.22.79.11
 v2n0.nic.xn--rovu88b.	172800	IN	AAAA	2a01:8840:4d::11
 v2n1.nic.xn--rovu88b.	172800	IN	A	161.232.39.11
 v2n1.nic.xn--rovu88b.	172800	IN	AAAA	2a01:8840:10d::11
+xn--rvc1e0am3e.		172800	IN	NS	ns1.registry.in.
+xn--rvc1e0am3e.		172800	IN	NS	ns2.registry.in.
+xn--rvc1e0am3e.		172800	IN	NS	ns3.registry.in.
+xn--rvc1e0am3e.		172800	IN	NS	ns4.registry.in.
 xn--rvc1e0am3e.		172800	IN	NS	ns01.trs-dns.com.
 xn--rvc1e0am3e.		172800	IN	NS	ns01.trs-dns.net.
 xn--rvc1e0am3e.		172800	IN	NS	ns10.trs-dns.org.
 xn--rvc1e0am3e.		172800	IN	NS	ns10.trs-dns.info.
 xn--rvc1e0am3e.		86400	IN	DS	42550 13 2 60246B2ED0A73E4AC90007C1C4F9F066085EF2E8DDB8FC3B9B67900A 57A6807E
+xn--s9brj9c.		172800	IN	NS	ns1.registry.in.
+xn--s9brj9c.		172800	IN	NS	ns2.registry.in.
+xn--s9brj9c.		172800	IN	NS	ns3.registry.in.
+xn--s9brj9c.		172800	IN	NS	ns4.registry.in.
 xn--s9brj9c.		172800	IN	NS	ns01.trs-dns.com.
 xn--s9brj9c.		172800	IN	NS	ns01.trs-dns.net.
 xn--s9brj9c.		172800	IN	NS	ns10.trs-dns.org.
@@ -20317,6 +20372,10 @@ xn--xkc2al3hye2a.	172800	IN	NS	t.nic.lk.
 xn--xkc2al3hye2a.	172800	IN	NS	y.nic.lk.
 xn--xkc2al3hye2a.	172800	IN	NS	ns1.ac.lk.
 xn--xkc2al3hye2a.	86400	IN	DS	50119 13 2 7265BE9F2AD36094B61328002767713C929EE655A41E5ABA912287EC 0B8EF2E6
+xn--xkc2dl3a5ee0h.	172800	IN	NS	ns1.registry.in.
+xn--xkc2dl3a5ee0h.	172800	IN	NS	ns2.registry.in.
+xn--xkc2dl3a5ee0h.	172800	IN	NS	ns3.registry.in.
+xn--xkc2dl3a5ee0h.	172800	IN	NS	ns4.registry.in.
 xn--xkc2dl3a5ee0h.	172800	IN	NS	ns01.trs-dns.com.
 xn--xkc2dl3a5ee0h.	172800	IN	NS	ns01.trs-dns.net.
 xn--xkc2dl3a5ee0h.	172800	IN	NS	ns10.trs-dns.org.
